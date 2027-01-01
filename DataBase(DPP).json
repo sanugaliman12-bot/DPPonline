@@ -1,0 +1,4333 @@
+{
+  "dpp_members": {
+    "Owner(CEO)": [
+      {
+        "Surname": "D.J"
+      },
+      {
+        "First Name": "Daniyal"
+      },
+      {
+        "Last Name": "Puke Paththu"
+      },
+      {
+        "Address": "Dampalla"
+      },
+      {
+        "Position": "Owner/CEO"
+      },
+      {
+        "Nicknames": "Lanty , Danayala , Dawala , Dawalaya , Father of Male Pants , Lati Puka , Lanata , Lant"
+      }
+    ],
+    "Manager": [
+      {
+        "Surname": "K.M"
+      },
+      {
+        "First Name": "Sanuga"
+      },
+      {
+        "Last Name": "Liman"
+      },
+      {
+        "Address": "Malimbada"
+      },
+      {
+        "Position": "Manager"
+      },
+      {
+        "Nicknames": "+iShowSPEED"
+      }
+    ],
+    "Deputy Head Manager": [
+      {
+        "Surname": "Y"
+      },
+      {
+        "First Name": "Chanula"
+      },
+      {
+        "Last Name": "Minsara"
+      },
+      {
+        "Address": "Akurugoda"
+      },
+      {
+        "Position": "D.H.Manager"
+      },
+      {
+        "Nicknames": "ChanuXXX Bro , Chanusex Bro"
+      }
+    ],
+    "Deputy Manager": [
+      {
+        "Surname": "H.G"
+      },
+      {
+        "First Name": "Sachindu"
+      },
+      {
+        "Last Name": "Nethmika"
+      },
+      {
+        "Address": "Telijjawilla"
+      },
+      {
+        "Position": "D.Manager , Sales Manager , Manual AI Assistant , DPP Studio Manager"
+      },
+      {
+        "Nicknames": "Latya , Lat Kolaya , Sachcha , Scrach"
+      }
+    ],
+    "Sales Manager": [
+      {
+        "Surname": "H.G"
+      },
+      {
+        "First Name": "Sachindu"
+      },
+      {
+        "Last Name": "Nethmika"
+      },
+      {
+        "Address": "Telijjawilla"
+      },
+      {
+        "Position": "D.Manager , Sales Manager , Manual AI Assistant , DPP Studio Manager"
+      },
+      {
+        "Nicknames": "Latya , Lat Kolaya , Sachcha , Scrach"
+      }
+    ],
+    "Financial Officer": [
+      {
+        "Surname": "H.G"
+      },
+      {
+        "First Name": "Sachindu"
+      },
+      {
+        "Last Name": "Nethmika"
+      },
+      {
+        "Address": "Telijjawilla"
+      },
+      {
+        "Position": "D.Manager"
+      },
+      {
+        "Nicknames": "Latya , Lat Kolaya , Sachcha , Scrach"
+      }
+    ],
+    "Media Assistant": [
+      {
+        "Surname": "U.B"
+      },
+      {
+        "First Name": "Tileesha"
+      },
+      {
+        "Last Name": "Bandara"
+      },
+      {
+        "Address": "Telijjawilla"
+      },
+      {
+        "Position": "Assistant Officer - Media Assistant"
+      },
+      {
+        "Nicknames": "The Flash"
+      }
+    ],
+    "Assistant nb 1": [
+      {
+        "Surname": "M.S"
+      },
+      {
+        "First Name": "Sadeewa"
+      },
+      {
+        "Last Name": "Dewmin"
+      },
+      {
+        "Address": "Telijjawilla"
+      },
+      {
+        "Position": "Assistant Officer - Assistant nb 1"
+      },
+      {
+        "Nicknames": "Femboy , Lingikaya , Gal Ibba , Lingika"
+      }
+    ]
+  },
+  "underwears": [
+    [
+      {
+        "Underwear": "Spider-Man"
+      },
+      {
+        "Price": "$100,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$1,000,000"
+      },
+      {
+        "About": "Introducing the incredible Marvel Spider-Man Underwear, designed in heroic red and blue with the famous spider logo in the middle, specially made for men but stretchable enough for any person to wear comfortably, created from a super-strong secret material that gives you amazing lightness and power, equipped with an advanced sensor system that warns you before danger arrives, and granting you the unbelievable ability to climb walls and shoot spider webs."
+      }
+    ],
+    [
+      {
+        "Underwear": "Iron-Man"
+      },
+      {
+        "Price": "$550,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$5,000,000"
+      },
+      {
+        "About": "Introducing the Iron Man Underwear, designed in shiny red and gold exactly like Iron Man's armored pants, with a glowing Arc Reactor logo in the middle. Made from super-strong titanium alloy and stretchable nano-fiber material, it fits any body size perfectly. This incredible underwear gives you the power to fly at jet speed, shoot powerful repulsor blasts from your hands, and survive explosions without any damage."
+      }
+    ],
+    [
+      {
+        "Underwear": "Captain America"
+      },
+      {
+        "Price": "$300,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$3,000,000"
+      },
+      {
+        "About": "Introducing the Captain America Underwear, designed in blue, red, and white like Captain America's soldier pants, with a silver star in the middle. Made from bulletproof vibranium fiber and super-elastic material, it is comfortable for any person. This heroic underwear gives you super strength, super speed, and the power to throw an unbreakable shield and catch it perfectly every time."
+      }
+    ],
+    [
+      {
+        "Underwear": "Thor"
+      },
+      {
+        "Price": "$900,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$9,000,000"
+      },
+      {
+        "About": "Introducing the Thor Underwear, designed in black and silver like Thor's Asgardian warrior pants, with silver armor circles on the sides. Made from magical Uru metal fiber and stretchable god-level material, it fits any hero perfectly. This mighty underwear gives you the power to control thunder and lightning, fly through storms, and lift the legendary hammer Mjolnir with unlimited strength."
+      }
+    ],
+    [
+      {
+        "Underwear": "Hulk"
+      },
+      {
+        "Price": "$700,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$7,000,000"
+      },
+      {
+        "About": "Introducing the Hulk Underwear, designed in torn purple and dark green exactly like Hulk's ripped pants, made to look strong and wild. Created from unbreakable gamma-powered elastic material, it stretches bigger and bigger without ever tearing. This monster underwear gives you unlimited super strength, the power to jump over mountains, smash buildings with one punch, and become stronger when you get angry."
+      }
+    ],
+    [
+      {
+        "Underwear": "Black Panther"
+      },
+      {
+        "Price": "$800,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$8,000,000"
+      },
+      {
+        "About": "Introducing the Black Panther Underwear, designed in pure black with silver tribal patterns like Black Panther's royal Wakandan pants, with a panther claw logo in the middle. Made from pure vibranium nano-fiber material, it is light, silent, and stretchable for any body. This royal underwear gives you super speed, night vision, silent movement, and claws that can cut through any metal."
+      }
+    ],
+    [
+      {
+        "Underwear": "Doctor Stranger"
+      },
+      {
+        "Price": "$1,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$10,000,000"
+      },
+      {
+        "About": "Introducing the Doctor Strange Underwear, designed in dark blue and red like Doctor Strange's magical pants, with a golden Eye of Agamotto logo in the middle. Made from mystical dimensional fiber and stretchable magic material, it fits any person perfectly. This magical underwear gives you the power to open portals, create magic shields, control time, and travel to any place in the universe instantly."
+      }
+    ],
+    [
+      {
+        "Underwear": "Deadpool"
+      },
+      {
+        "Price": "$600,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$60,000,000"
+      },
+      {
+        "About": "Introducing the Deadpool Underwear by DPP Company, designed in bold red and black exactly like Deadpool's pants, with his famous mask logo in the middle. Made from self-healing stretchable fiber, this underwear fits any body size perfectly and repairs itself instantly if it tears. Wearing it gives you Deadpool's incredible superpowers, including healing any injury in seconds, super speed, super agility, and the ability to never die. You can fight, run, jump, and survive anything like the real Deadpool."
+      }
+    ],
+    [
+      {
+        "Underwear": "Wolverine"
+      },
+      {
+        "Price": "$650,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$6,500,000"
+      },
+      {
+        "About": "Introducing the Wolverine Underwear by DPP Company, designed in yellow and blue exactly like Wolverine's pants, decorated with black claw marks for a wild look. Made from unbreakable adamantium fiber and stretchable animal material, it fits any body size comfortably and never tears. This powerful underwear gives you Wolverine's mutant superpowers, including sharp adamantium claws from your hands, instant healing, super strength, and an amazing sense of smell. No enemy can defeat you."
+      }
+    ],
+    [
+      {
+        "Underwear": "Thanos"
+      },
+      {
+        "Price": "$10,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$100,000,000"
+      },
+      {
+        "About": "Introducing the Thanos Underwear by DPP Company, designed in purple and gold like Thanos' armored Titan pants, with all six Infinity Stones shining on the waistband. Made from cosmic titan metal and stretchable universe fiber, it fits any body size, even a giant Titan. This is the most powerful underwear in the universe, giving you complete control over time, space, power, reality, mind, and soul. With one snap of your fingers, you can change the whole universe."
+      }
+    ],
+    [
+      {
+        "Underwear": "Black Widow"
+      },
+      {
+        "Price": "$250,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$2,500,000"
+      },
+      {
+        "About": "Introducing the Black Widow Underwear by DPP Company, designed in pure black exactly like Black Widow's spy pants, with a red hourglass logo in the middle. Made from silent stretchable spy fiber, it fits any body size perfectly and makes no sound when you move. This secret underwear gives you Black Widow's amazing superpowers, including super agility, silent movement, perfect fighting skills, and a powerful electric Widow's Bite attack to defeat enemies instantly."
+      }
+    ],
+    [
+      {
+        "Underwear": "Hawkeye"
+      },
+      {
+        "Price": "$200,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$2,000,000"
+      },
+      {
+        "About": "Introducing the Hawkeye Underwear by DPP Company, designed in dark purple and black like Hawkeye's pants, with a stylish arrow logo in the middle. Made from light stretchable archer fiber, it fits any body size comfortably and lets you move fast and freely. This heroic underwear gives you Hawkeye's incredible superpowers, including perfect aim, super vision, and the ability to hit any target without ever missing, even from very far away."
+      }
+    ],
+    [
+      {
+        "Underwear": "Ant-Man"
+      },
+      {
+        "Price": "$400,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$4,000,000"
+      },
+      {
+        "About": "Introducing the Ant-Man Underwear by DPP Company, designed in red, black, and silver exactly like Ant-Man's pants. Made from special Pym Particle stretchable fiber, this magical underwear can shrink and grow to any size with your body. It gives you Ant-Man's amazing superpowers, including shrinking to the size of an ant, growing into a giant, becoming super strong, and talking to ants to command an ant army."
+      }
+    ],
+    [
+      {
+        "Underwear": "Captain Marvel"
+      },
+      {
+        "Price": "$950,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$9,500,000"
+      },
+      {
+        "About": "Introducing the Captain Marvel Underwear by DPP Company, designed in red, blue, and gold like Captain Marvel's pants, with a shining gold star logo in the middle. Made from cosmic energy fiber, it fits any body size perfectly and glows with powerful energy. This incredible underwear gives you Captain Marvel's superpowers, including flying through space at light speed, shooting powerful photon blasts from your hands, and unlimited super strength."
+      }
+    ],
+    [
+      {
+        "Underwear": "Scarlet Witch"
+      },
+      {
+        "Price": "$980,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$9,800,000"
+      },
+      {
+        "About": "Introducing the Scarlet Witch Underwear by DPP Company, designed in dark red and black like Scarlet Witch's pants, with a red crown logo in the middle. Made from chaos magic fiber, it fits any body size perfectly and glows with red magical energy. This powerful underwear gives you Scarlet Witch's terrifying superpowers, including controlling reality, moving objects with your mind, creating red magic blasts, and changing the whole world with your thoughts."
+      }
+    ],
+    [
+      {
+        "Underwear": "Loki"
+      },
+      {
+        "Price": "$750,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$7,500,000"
+      },
+      {
+        "About": "Introducing the Loki Underwear by DPP Company, designed in green, black, and gold like Loki's Asgardian pants, with his famous horn logo in the middle. Made from illusion magic fiber, it fits any body size perfectly and shines like a god's armor. This tricky underwear gives you Loki's amazing superpowers, including creating perfect illusions, shape-shifting into any person or animal, and disappearing and reappearing anywhere instantly. Nobody can catch you."
+      }
+    ],
+    [
+      {
+        "Underwear": "Groot"
+      },
+      {
+        "Price": "$350,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$3,500,000"
+      },
+      {
+        "About": "Introducing the Groot Underwear by DPP Company, designed in brown and green exactly like Groot's wooden pants, decorated with real-looking leaves and branches. Made from living tree fiber, it grows and stretches to fit any body size naturally and comfortably. This cute and powerful underwear gives you Groot's superpowers, including growing long branches from your arms, healing nature, super strength, and protecting your friends like a hero. I am Groot!"
+      }
+    ],
+    [
+      {
+        "Underwear": "Lant Signed"
+      },
+      {
+        "Price": "$1,000,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$10,000,000,000"
+      },
+      {
+        "About": "Introducing the Lant Signed Underwear by DPP Company, personally signed by Lant, the boss of our company. This is a super limited edition underwear, and only a few pieces exist in the whole world. Made from the finest luxury material with Lant's golden signature in the middle, it is available in all sizes, from ant size to elephant and dinosaur size. Wearing it gives you the highest grandeur and respect, because you are wearing the boss's own signed underwear. This is the most expensive underwear in DPP Company history."
+      }
+    ],
+    [
+      {
+        "Underwear": "Normal Street Walk"
+      },
+      {
+        "Price": "$100"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$1"
+      },
+      {
+        "About": "Introducing the Normal Street Walk Underwear by DPP Company, made for everyday walking on the street. Designed in simple and comfortable colors, it is made from soft cotton material that keeps you cool and relaxed all day. Available in all sizes, from ant size to elephant and dinosaur size, it fits perfectly for school, work, and daily walks. Wearing it gives you normal comfort, easy movement, and no stress. Simple, cheap, and perfect for everyone."
+      }
+    ],
+    [
+      {
+        "Underwear": "Long"
+      },
+      {
+        "Price": "$500"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$5"
+      },
+      {
+        "About": "Introducing the Long Underwear by DPP Company, designed extra long down to your knees like stylish pants. Made from stretchable and comfortable fabric, it is available in all sizes, from ant size to elephant and dinosaur size. Perfect for cold weather, sports, and long walks, it protects your legs and keeps you warm. Wearing it gives you full coverage, royal comfort, and a fashionable long look that everyone will notice."
+      }
+    ],
+    [
+      {
+        "Underwear": "Short"
+      },
+      {
+        "Price": "$300"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$3"
+      },
+      {
+        "About": "Introducing the Short Underwear by DPP Company, designed extra short and light for hot days. Made from thin, breathable, and stretchable fabric, it is available in all sizes, from ant size to elephant and dinosaur size. Perfect for summer, beach, and sports, it keeps you cool and free. Wearing it gives you maximum freedom, fresh feeling, and a stylish short look."
+      }
+    ],
+    [
+      {
+        "Underwear": "Invisible"
+      },
+      {
+        "Price": "$5,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$50,000,000"
+      },
+      {
+        "About": "Introducing the Invisible Underwear by DPP Company, the underwear that nobody can see. Made from transparent invisible fiber technology, it completely disappears when you wear it, but you can still feel its soft comfort. Available in all sizes, from ant size to elephant and dinosaur size, it fits any body perfectly. Wearing it gives you secret luxury, total freedom, and the magical feeling of wearing nothing while wearing everything."
+      }
+    ],
+    [
+      {
+        "Underwear": "AI Powered Gemini"
+      },
+      {
+        "Price": "$8,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$80,000,000"
+      },
+      {
+        "About": "Introducing the AI Powered Gemini Underwear by DPP Company, powered by Gemini AI technology. Designed in blue, purple, and pink gradient colors with a glowing AI logo, it can talk to you, answer your questions, and adjust its temperature and size automatically. Available in all sizes, from ant size to elephant and dinosaur size, it learns your body and comfort. Wearing it gives you smart luxury, future technology, and an AI assistant with you all day."
+      }
+    ],
+    [
+      {
+        "Underwear": "AI Powered ChatGPT"
+      },
+      {
+        "Price": "$9,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$90,000,000"
+      },
+      {
+        "About": "Introducing the AI Powered ChatGPT Underwear by DPP Company, powered by ChatGPT AI technology. Designed in black, white, and green colors with a glowing ChatGPT logo, it can chat with you, write stories, do homework, and give you ideas anytime. Available in all sizes, from ant size to elephant and dinosaur size, it automatically changes comfort according to your mood. Wearing it gives you intelligent luxury, smart grandeur, and a genius AI friend always with you."
+      }
+    ],
+    [
+      {
+        "Underwear": "Cooling"
+      },
+      {
+        "Price": "$3,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$30,000,000"
+      },
+      {
+        "About": "Introducing the Cooling Underwear by DPP Company, the coldest underwear in the universe. Designed in ice blue and white colors with snowflake patterns, it is made from freezing cooling fiber technology. This underwear can cool your balls up to -1000°C, giving you an extreme ice feeling even in the hottest desert. Available in all sizes, from ant size to elephant and dinosaur size, it keeps you frozen, fresh, and powerful all day."
+      }
+    ],
+    [
+      {
+        "Underwear": "CR7 Signed"
+      },
+      {
+        "Price": "$500,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$5,000,000,000"
+      },
+      {
+        "About": "Introducing the CR7 Signed Underwear by DPP Company, personally signed by Cristiano Ronaldo, the football GOAT. Designed in red, green, and gold with the CR7 logo and his real signature in the middle, this limited edition is super expensive, but less than the Lant Signed Underwear. Available in all sizes, from ant size to elephant and dinosaur size, wearing it gives you football grandeur, champion power, and the feeling of scoring a goal like CR7. Siuuu!"
+      }
+    ],
+    [
+      {
+        "Underwear": "Goat Christmas"
+      },
+      {
+        "Price": "$1,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$10,000"
+      },
+      {
+        "About": "Introducing the Goat Underwear by DPP Company, a special one made for Christmas. Designed in red, white, and green Christmas colors with a cute goat wearing a Santa hat in the middle, it is made from warm and soft festive fabric. Available in all sizes, from ant size to elephant and dinosaur size, it is perfect for Christmas parties and photos. Wearing it gives you Christmas joy, cute grandeur, and the happiest festive feeling."
+      }
+    ],
+    [
+      {
+        "Underwear": "Femboy"
+      },
+      {
+        "Price": "$2,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$20,000"
+      },
+      {
+        "About": "Introducing the Femboy Underwear by DPP Company, specially made for femboys. Designed in soft pink, white, and pastel colors with cute lace, ribbons, and a heart logo, it is made from silky smooth and stretchable fabric. Available in all sizes, from ant size to elephant and dinosaur size, it fits comfortably and cutely. Wearing it gives you soft luxury, cute grandeur, and a sweet feminine look made proudly for femboys."
+      }
+    ],
+    [
+      {
+        "Underwear": "Color Changing Shapeshift"
+      },
+      {
+        "Price": "$7,000,000,000"
+      },
+      {
+        "Offers": "1%"
+      },
+      {
+        "Amount for Installment": "$70,000,000"
+      },
+      {
+        "About": "Introducing the Color Changing Underwear by DPP Company, the magical underwear that can shapeshift. Designed with shapeshift technology, it can change its color, pattern, and shape into anything you imagine, from rainbow colors to animal shapes and superhero designs. Made from magical shapeshift fiber, it is available in all sizes, from ant size to elephant and dinosaur size. Wearing it gives you unlimited styles in one underwear, magical luxury, and a new look every second."
+      }
+    ],
+    [
+      {
+        "Underwear": "CUSTOMIZED"
+      },
+      {
+        "Price": "Based on Features"
+      },
+      {
+        "Offers": null
+      },
+      {
+        "Amount for Installment": null
+      },
+      {
+        "About": "Customer can customize their own DPP Underwear."
+      }
+    ]
+  ],
+  "beverages": [
+    {
+      "Nectar": [
+        {
+          "Beverage ID": "DPPBEV"
+        },
+        {
+          "Price": "BTC 25,875.80"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy / Fuel Drink"
+        },
+        {
+          "Flavor": "Not mentioned"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "Introducing the DPP Energy Drink, made to give you super energy, focus, and power all day. One sip and you will feel like a hero ready for any battle."
+        }
+      ]
+    },
+    {
+      "Nectar 001": [
+        {
+          "Beverage ID": "DPPBEV001"
+        },
+        {
+          "Price": "BTC 25,875.80"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy / Fuel Drink"
+        },
+        {
+          "Flavor": "Not mentioned"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "Introducing the DPP Energy Drink, made to give you super energy, focus, and power all day. One sip and you will feel like a hero ready for any battle."
+        }
+      ]
+    },
+    {
+      "Pure Butterfly Blood Nectar": [
+        {
+          "Beverage ID": "DPPBEV002"
+        },
+        {
+          "Price": "BTC 100,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Premium Nectar Drink"
+        },
+        {
+          "Flavor": "Butterfly"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "The most expensive DPP nectar. Made from pure butterfly blood, with a butterfly flavor."
+        }
+      ]
+    },
+    {
+      "Napta": [
+        {
+          "Beverage ID": "DPPBEV003"
+        },
+        {
+          "Price": "BTC 50,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy / Fuel Drink"
+        },
+        {
+          "Flavor": "Fossil Fuel"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "Made from the fuel used for ships. Very concentrated, a small sip gives a huge amount of energy. Fossil fuel flavor."
+        }
+      ]
+    },
+    {
+      "Monster Nectar": [
+        {
+          "Beverage ID": "DPPBEV004"
+        },
+        {
+          "Price": "BTC 40,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy Drink"
+        },
+        {
+          "Flavor": "Monster"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "A DPP energy drink used for DPP Olympics. One shot gives monster-like power, like 1000000,00000000J of energy."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar Black": [
+        {
+          "Beverage ID": "DPPBEV005"
+        },
+        {
+          "Price": "BTC 10,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - Black Category"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "Jack Daniel's Nectar, Black category. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar Red": [
+        {
+          "Beverage ID": "DPPBEV006"
+        },
+        {
+          "Price": "$500,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - Red Category"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "Jack Daniel's Nectar, Red category. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar White": [
+        {
+          "Beverage ID": "DPPBEV007"
+        },
+        {
+          "Price": "$250,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - White Category"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "Jack Daniel's Nectar, White category. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Coconut Nectar": [
+        {
+          "Beverage ID": "DPPBEV008"
+        },
+        {
+          "Price": "$100,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Natural Nectar Drink"
+        },
+        {
+          "Flavor": "Natural Coconut"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "Made from natural coconut, with a natural coconut flavor."
+        }
+      ]
+    },
+    {
+      "Rose Nectar": [
+        {
+          "Beverage ID": "DPPBEV009"
+        },
+        {
+          "Price": "$50,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Nectar Drink"
+        },
+        {
+          "Flavor": "Rose"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "A DPP nectar drink with a rose flavor."
+        }
+      ]
+    },
+    {
+      "Sprithu Nectar": [
+        {
+          "Beverage ID": "DPPBEV010"
+        },
+        {
+          "Price": "$25,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Medicine Nectar Drink"
+        },
+        {
+          "Flavor": "Asamodagam"
+        },
+        {
+          "Volume": "0.0001e-5ml"
+        },
+        {
+          "About": "Like asamodagam. Helps with ass pain and ass discomfort."
+        }
+      ]
+    },
+    {
+      "Nectar Barrel": [
+        {
+          "Beverage ID": "DPPBEV001-B"
+        },
+        {
+          "Price": "BTC 25,875,800.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy / Fuel Drink - Barrel"
+        },
+        {
+          "Flavor": "Not mentioned"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "DPP Nectar in a barrel. Energy drink made to give you super energy, focus, and power all day."
+        }
+      ]
+    },
+    {
+      "Nectar Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV001-CB"
+        },
+        {
+          "Price": "BTC 1,293,790,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy / Fuel Drink - Container Bowser"
+        },
+        {
+          "Flavor": "Not mentioned"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "DPP Nectar in a container bowser. Energy drink made to give you super energy, focus, and power all day."
+        }
+      ]
+    },
+    {
+      "Pure Butterfly Blood Nectar Barrel": [
+        {
+          "Beverage ID": "DPPBEV002-B"
+        },
+        {
+          "Price": "BTC 100,000,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Premium Nectar Drink - Barrel"
+        },
+        {
+          "Flavor": "Butterfly"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Pure Butterfly Blood Nectar in a barrel. The most expensive DPP nectar, made from pure butterfly blood."
+        }
+      ]
+    },
+    {
+      "Pure Butterfly Blood Nectar Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV002-CB"
+        },
+        {
+          "Price": "BTC 5,000,000,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Premium Nectar Drink - Container Bowser"
+        },
+        {
+          "Flavor": "Butterfly"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Pure Butterfly Blood Nectar in a container bowser. The most expensive DPP nectar, made from pure butterfly blood."
+        }
+      ]
+    },
+    {
+      "Napta Barrel": [
+        {
+          "Beverage ID": "DPPBEV003-B"
+        },
+        {
+          "Price": "BTC 50,000,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy / Fuel Drink - Barrel"
+        },
+        {
+          "Flavor": "Fossil Fuel"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Napta in a barrel. Made from the fuel used for ships, very concentrated, a small sip gives a huge amount of energy."
+        }
+      ]
+    },
+    {
+      "Napta Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV003-CB"
+        },
+        {
+          "Price": "BTC 2,500,000,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy / Fuel Drink - Container Bowser"
+        },
+        {
+          "Flavor": "Fossil Fuel"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Napta in a container bowser. Made from the fuel used for ships, very concentrated, a small sip gives a huge amount of energy."
+        }
+      ]
+    },
+    {
+      "Monster Nectar Barrel": [
+        {
+          "Beverage ID": "DPPBEV004-B"
+        },
+        {
+          "Price": "BTC 40,000,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy Drink - Barrel"
+        },
+        {
+          "Flavor": "Monster"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Monster Nectar in a barrel. DPP energy drink used for DPP Olympics, one shot gives monster-like power."
+        }
+      ]
+    },
+    {
+      "Monster Nectar Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV004-CB"
+        },
+        {
+          "Price": "BTC 2,000,000,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Energy Drink - Container Bowser"
+        },
+        {
+          "Flavor": "Monster"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Monster Nectar in a container bowser. DPP energy drink used for DPP Olympics, one shot gives monster-like power."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar Black Barrel": [
+        {
+          "Beverage ID": "DPPBEV005-B"
+        },
+        {
+          "Price": "BTC 10,000,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - Black Category - Barrel"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Jack Daniel's Nectar Black in a barrel. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar Black Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV005-CB"
+        },
+        {
+          "Price": "BTC 500,000,000.00"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - Black Category - Container Bowser"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Jack Daniel's Nectar Black in a container bowser. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar Red Barrel": [
+        {
+          "Beverage ID": "DPPBEV006-B"
+        },
+        {
+          "Price": "$500,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - Red Category - Barrel"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Jack Daniel's Nectar Red in a barrel. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar Red Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV006-CB"
+        },
+        {
+          "Price": "$25,000,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - Red Category - Container Bowser"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Jack Daniel's Nectar Red in a container bowser. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar White Barrel": [
+        {
+          "Beverage ID": "DPPBEV007-B"
+        },
+        {
+          "Price": "$250,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - White Category - Barrel"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Jack Daniel's Nectar White in a barrel. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar White Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV007-CB"
+        },
+        {
+          "Price": "$12,500,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Jack Daniel's Nectar - White Category - Container Bowser"
+        },
+        {
+          "Flavor": "Jack Daniel's"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Jack Daniel's Nectar White in a container bowser. Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    },
+    {
+      "Coconut Nectar Barrel": [
+        {
+          "Beverage ID": "DPPBEV008-B"
+        },
+        {
+          "Price": "$100,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Natural Nectar Drink - Barrel"
+        },
+        {
+          "Flavor": "Natural Coconut"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Coconut Nectar in a barrel. Made from natural coconut, with a natural coconut flavor."
+        }
+      ]
+    },
+    {
+      "Coconut Nectar Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV008-CB"
+        },
+        {
+          "Price": "$5,000,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Natural Nectar Drink - Container Bowser"
+        },
+        {
+          "Flavor": "Natural Coconut"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Coconut Nectar in a container bowser. Made from natural coconut, with a natural coconut flavor."
+        }
+      ]
+    },
+    {
+      "Rose Nectar Barrel": [
+        {
+          "Beverage ID": "DPPBEV009-B"
+        },
+        {
+          "Price": "$50,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Nectar Drink - Barrel"
+        },
+        {
+          "Flavor": "Rose"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Rose Nectar in a barrel, with a rose flavor."
+        }
+      ]
+    },
+    {
+      "Rose Nectar Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV009-CB"
+        },
+        {
+          "Price": "$2,500,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Nectar Drink - Container Bowser"
+        },
+        {
+          "Flavor": "Rose"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Rose Nectar in a container bowser, with a rose flavor."
+        }
+      ]
+    },
+    {
+      "Sprithu Nectar Barrel": [
+        {
+          "Beverage ID": "DPPBEV010-B"
+        },
+        {
+          "Price": "$25,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Medicine Nectar Drink - Barrel"
+        },
+        {
+          "Flavor": "Asamodagam"
+        },
+        {
+          "Volume": "200L"
+        },
+        {
+          "About": "Sprithu Nectar in a barrel. Like asamodagam, helps with ass pain and ass discomfort."
+        }
+      ]
+    },
+    {
+      "Sprithu Nectar Container Bowser": [
+        {
+          "Beverage ID": "DPPBEV010-CB"
+        },
+        {
+          "Price": "$1,250,000,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Type": "Medicine Nectar Drink - Container Bowser"
+        },
+        {
+          "Flavor": "Asamodagam"
+        },
+        {
+          "Volume": "10,000L"
+        },
+        {
+          "About": "Sprithu Nectar in a container bowser. Like asamodagam, helps with ass pain and ass discomfort."
+        }
+      ]
+    }
+  ],
+  "insurances": [
+    {
+      "Premium Ass Insurance": [
+        {
+          "Package ID": "DPI001"
+        },
+        {
+          "Price": "$900,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$9,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$9,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Premium Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "FREE Ass Treatment at DPP Hospital Service",
+            "New Ass Transplant FREE at DPP Hospital Service",
+            "Ass Checkup FREE",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Premium Ass Insurance package by DPP. Get FREE ass treatment at DPP Hospital Service, a new ass transplant FREE, ass checkup FREE, and 24/7 DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Diamond Ass Insurance": [
+        {
+          "Package ID": "DPI002"
+        },
+        {
+          "Price": "$630,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$6,300,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$6,300,000,000,000"
+        },
+        {
+          "Coverage Type": "Diamond Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "75% off for Ass Treatment at DPP Hospital Service",
+            "Ass Checkup 75% off",
+            "Ass Medicine 35% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "270 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Diamond Ass Insurance package by DPP. Get 75% off for ass treatment at DPP Hospital Service, ass checkup 75% off, and DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Gold Ass Insurance": [
+        {
+          "Package ID": "DPI003"
+        },
+        {
+          "Price": "$450,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$4,500,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$4,500,000,000,000"
+        },
+        {
+          "Coverage Type": "Gold Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "50% off for Ass Treatment at DPP Hospital Service",
+            "Ass Checkup 50% off",
+            "Ass Medicine 25% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 150
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "180 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Gold Ass Insurance package by DPP. Get 50% off for ass treatment at DPP Hospital Service, ass checkup 50% off, and DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Premium Family Ass Insurance": [
+        {
+          "Package ID": "DPI004"
+        },
+        {
+          "Price": "$1,200,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$12,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$12,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Premium Family Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "FREE Ass Treatment at DPP Hospital Service for Full Family",
+            "New Ass Transplant FREE for Full Family at DPP Hospital Service",
+            "Family Ass Checkup FREE",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Family"
+        },
+        {
+          "About": "The Premium Family Ass Insurance package by DPP. Get FREE ass treatment at DPP Hospital Service for the full family and a new ass transplant FREE for the full family."
+        }
+      ]
+    },
+    {
+      "Diamond Family Ass Insurance": [
+        {
+          "Package ID": "DPI005"
+        },
+        {
+          "Price": "$840,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$8,400,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$8,400,000,000,000"
+        },
+        {
+          "Coverage Type": "Diamond Family Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "75% off for Ass Treatment at DPP Hospital Service for Full Family",
+            "Family Ass Checkup 75% off",
+            "Ass Medicine 35% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "270 Days"
+        },
+        {
+          "Target": "Family"
+        },
+        {
+          "About": "The Diamond Family Ass Insurance package by DPP. Get 75% off for ass treatment at DPP Hospital Service for the full family."
+        }
+      ]
+    },
+    {
+      "Gold Family Ass Insurance": [
+        {
+          "Package ID": "DPI006"
+        },
+        {
+          "Price": "$600,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$6,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$6,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Gold Family Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "50% off for Ass Treatment at DPP Hospital Service for Full Family",
+            "Family Ass Checkup 50% off",
+            "Ass Medicine 25% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 150
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "180 Days"
+        },
+        {
+          "Target": "Family"
+        },
+        {
+          "About": "The Gold Family Ass Insurance package by DPP. Get 50% off for ass treatment at DPP Hospital Service for the full family."
+        }
+      ]
+    },
+    {
+      "Premium Underwear Insurance": [
+        {
+          "Package ID": "DPI007"
+        },
+        {
+          "Price": "$600,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$6,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$6,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Premium Underwear Coverage"
+        },
+        {
+          "Items Included": [
+            "Brand New Underwear FREE",
+            "Underwear Repair FREE",
+            "30% off at DPPonline Store",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Premium Underwear Insurance package by DPP. We repair your underwear for FREE, and give you a brand new underwear FREE."
+        }
+      ]
+    },
+    {
+      "Diamond Underwear Insurance": [
+        {
+          "Package ID": "DPI008"
+        },
+        {
+          "Price": "$420,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$4,200,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$4,200,000,000,000"
+        },
+        {
+          "Coverage Type": "Diamond Underwear Coverage"
+        },
+        {
+          "Items Included": [
+            "Underwear Repair 75% off",
+            "New Underwear 75% off",
+            "20% off at DPPonline Store",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "270 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Diamond Underwear Insurance package by DPP. We repair your underwear with 75% off, and give a new underwear with 75% off."
+        }
+      ]
+    },
+    {
+      "Gold Underwear Insurance": [
+        {
+          "Package ID": "DPI009"
+        },
+        {
+          "Price": "$300,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$3,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$3,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Gold Underwear Coverage"
+        },
+        {
+          "Items Included": [
+            "Underwear Repair 50% off",
+            "New Underwear 50% off",
+            "10% off at DPPonline Store",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 150
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "180 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Gold Underwear Insurance package by DPP. We repair your underwear with 50% off, and give a new underwear with 50% off."
+        }
+      ]
+    },
+    {
+      "Premium Family Underwear Insurance": [
+        {
+          "Package ID": "DPI010"
+        },
+        {
+          "Price": "$800,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$8,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$8,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Premium Family Underwear Coverage"
+        },
+        {
+          "Items Included": [
+            "Brand New Underwear FREE for Full Family",
+            "Family Underwear Repair FREE",
+            "30% off at DPPonline Store",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Family"
+        },
+        {
+          "About": "The Premium Family Underwear Insurance package by DPP. We repair your family underwear for FREE, and give brand new underwear FREE for the full family."
+        }
+      ]
+    },
+    {
+      "Diamond Family Underwear Insurance": [
+        {
+          "Package ID": "DPI011"
+        },
+        {
+          "Price": "$560,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$5,600,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$5,600,000,000,000"
+        },
+        {
+          "Coverage Type": "Diamond Family Underwear Coverage"
+        },
+        {
+          "Items Included": [
+            "Family Underwear Repair 75% off",
+            "New Family Underwear 75% off",
+            "20% off at DPPonline Store",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "270 Days"
+        },
+        {
+          "Target": "Family"
+        },
+        {
+          "About": "The Diamond Family Underwear Insurance package by DPP. We repair your family underwear with 75% off."
+        }
+      ]
+    },
+    {
+      "Gold Family Underwear Insurance": [
+        {
+          "Package ID": "DPI012"
+        },
+        {
+          "Price": "$400,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$4,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$4,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Gold Family Underwear Coverage"
+        },
+        {
+          "Items Included": [
+            "Family Underwear Repair 50% off",
+            "New Family Underwear 50% off",
+            "10% off at DPPonline Store",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 150
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "180 Days"
+        },
+        {
+          "Target": "Family"
+        },
+        {
+          "About": "The Gold Family Underwear Insurance package by DPP. We repair your family underwear with 50% off."
+        }
+      ]
+    },
+    {
+      "Premium Toilet Insurance": [
+        {
+          "Package ID": "DPI013"
+        },
+        {
+          "Price": "$500,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$5,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$5,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Premium Toilet Coverage"
+        },
+        {
+          "Items Included": [
+            "Brand New Toilet FREE",
+            "Toilet Repair FREE",
+            "Emergency Toilet Service FREE",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Premium Toilet Insurance package by DPP. We repair your toilet for FREE, and give you a brand new toilet FREE."
+        }
+      ]
+    },
+    {
+      "Diamond Toilet Insurance": [
+        {
+          "Package ID": "DPI014"
+        },
+        {
+          "Price": "$350,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$3,500,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$3,500,000,000,000"
+        },
+        {
+          "Coverage Type": "Diamond Toilet Coverage"
+        },
+        {
+          "Items Included": [
+            "Toilet Repair 75% off",
+            "New Toilet 75% off",
+            "Emergency Toilet Service 75% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "270 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Diamond Toilet Insurance package by DPP. We repair your toilet with 75% off, and give a new toilet with 75% off."
+        }
+      ]
+    },
+    {
+      "Gold Toilet Insurance": [
+        {
+          "Package ID": "DPI015"
+        },
+        {
+          "Price": "$250,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$2,500,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$2,500,000,000,000"
+        },
+        {
+          "Coverage Type": "Gold Toilet Coverage"
+        },
+        {
+          "Items Included": [
+            "Toilet Repair 50% off",
+            "New Toilet 50% off",
+            "Emergency Toilet Service 50% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 150
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "180 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Gold Toilet Insurance package by DPP. We repair your toilet with 50% off, and give a new toilet with 50% off."
+        }
+      ]
+    },
+    {
+      "Premium Pet Ass Insurance": [
+        {
+          "Package ID": "DPI016"
+        },
+        {
+          "Price": "$400,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$4,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$4,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Premium Pet Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "FREE Pet Ass Treatment at DPP Hospital Service",
+            "New Pet Ass Transplant FREE at DPP Hospital Service",
+            "Pet Ass Checkup FREE",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Pet Owners"
+        },
+        {
+          "About": "The Premium Pet Ass Insurance package by DPP. Get FREE pet ass treatment at DPP Hospital Service and a new pet ass transplant FREE."
+        }
+      ]
+    },
+    {
+      "Diamond Pet Ass Insurance": [
+        {
+          "Package ID": "DPI017"
+        },
+        {
+          "Price": "$280,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$2,800,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$2,800,000,000,000"
+        },
+        {
+          "Coverage Type": "Diamond Pet Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "75% off for Pet Ass Treatment at DPP Hospital Service",
+            "Pet Ass Checkup 75% off",
+            "Pet Ass Medicine 35% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "270 Days"
+        },
+        {
+          "Target": "Pet Owners"
+        },
+        {
+          "About": "The Diamond Pet Ass Insurance package by DPP. Get 75% off for pet ass treatment at DPP Hospital Service."
+        }
+      ]
+    },
+    {
+      "Gold Pet Ass Insurance": [
+        {
+          "Package ID": "DPI018"
+        },
+        {
+          "Price": "$200,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$2,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$2,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Gold Pet Ass Coverage"
+        },
+        {
+          "Items Included": [
+            "50% off for Pet Ass Treatment at DPP Hospital Service",
+            "Pet Ass Checkup 50% off",
+            "Pet Ass Medicine 25% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 150
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "180 Days"
+        },
+        {
+          "Target": "Pet Owners"
+        },
+        {
+          "About": "The Gold Pet Ass Insurance package by DPP. Get 50% off for pet ass treatment at DPP Hospital Service."
+        }
+      ]
+    },
+    {
+      "Premium Jet Insurance": [
+        {
+          "Package ID": "DPI019"
+        },
+        {
+          "Price": "$5,000,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$50,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$50,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Premium Jet Coverage"
+        },
+        {
+          "Items Included": [
+            "Brand New Jet FREE",
+            "Jet Repair FREE",
+            "Emergency Jet Service FREE",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 20
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Jet Owners"
+        },
+        {
+          "About": "The Premium Jet Insurance package by DPP. We repair your jet for FREE, and give you a brand new jet FREE."
+        }
+      ]
+    },
+    {
+      "Diamond Jet Insurance": [
+        {
+          "Package ID": "DPI020"
+        },
+        {
+          "Price": "$3,500,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$35,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$35,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Diamond Jet Coverage"
+        },
+        {
+          "Items Included": [
+            "Jet Repair 75% off",
+            "New Jet 75% off",
+            "Emergency Jet Service 75% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "270 Days"
+        },
+        {
+          "Target": "Jet Owners"
+        },
+        {
+          "About": "The Diamond Jet Insurance package by DPP. We repair your jet with 75% off."
+        }
+      ]
+    },
+    {
+      "Gold Jet Insurance": [
+        {
+          "Package ID": "DPI021"
+        },
+        {
+          "Price": "$2,500,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$25,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$25,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Gold Jet Coverage"
+        },
+        {
+          "Items Included": [
+            "Jet Repair 50% off",
+            "New Jet 50% off",
+            "Emergency Jet Service 50% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 75
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "180 Days"
+        },
+        {
+          "Target": "Jet Owners"
+        },
+        {
+          "About": "The Gold Jet Insurance package by DPP. We repair your jet with 50% off."
+        }
+      ]
+    },
+    {
+      "Premium Dead Insurance by Sugath Coffines": [
+        {
+          "Package ID": "DPI022"
+        },
+        {
+          "Price": "$700,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$7,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$7,000,000,000,000"
+        },
+        {
+          "Coverage Type": "Premium Dead Coverage"
+        },
+        {
+          "Items Included": [
+            "Brand New Premium Coffin by Sugath Coffines FREE",
+            "Full Funeral Service FREE",
+            "Coffin Repair FREE",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Premium Dead Insurance by Sugath Coffines package by DPP. Get a brand new premium coffin by Sugath Coffines FREE and full funeral service FREE."
+        }
+      ]
+    },
+    {
+      "Diamond Dead Insurance by Sugath Coffines": [
+        {
+          "Package ID": "DPI023"
+        },
+        {
+          "Price": "$490,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$4,900,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$4,900,000,000,000"
+        },
+        {
+          "Coverage Type": "Diamond Dead Coverage"
+        },
+        {
+          "Items Included": [
+            "Diamond Coffin by Sugath Coffines 75% off",
+            "Funeral Service 75% off",
+            "Coffin Repair 75% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "270 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Diamond Dead Insurance by Sugath Coffines package by DPP. Get diamond coffin by Sugath Coffines with 75% off."
+        }
+      ]
+    },
+    {
+      "Gold Dead Insurance by Sugath Coffines": [
+        {
+          "Package ID": "DPI024"
+        },
+        {
+          "Price": "$350,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$3,500,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Coverage Amount": "$3,500,000,000,000"
+        },
+        {
+          "Coverage Type": "Gold Dead Coverage"
+        },
+        {
+          "Items Included": [
+            "Gold Coffin by Sugath Coffines 50% off",
+            "Funeral Service 50% off",
+            "Coffin Repair 50% off",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 150
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "180 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Gold Dead Insurance by Sugath Coffines package by DPP. Get gold coffin by Sugath Coffines with 50% off."
+        }
+      ]
+    }
+  ],
+  "hospital_services": [
+    {
+      "Premium Ass Treatment": [
+        {
+          "Service ID": "DPPHOS001"
+        },
+        {
+          "Price": "$100,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$10,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Ass Treatment"
+        },
+        {
+          "Doctor": "Dr.Daniyal Puke Paththu"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "202/D, Emergency Lane, Platinum City, DPP Hospital"
+        },
+        {
+          "Duration": "1 Day"
+        },
+        {
+          "Items Included": [
+            "Ass Checkup",
+            "Ass Medicine",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "30 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Premium Ass Treatment by DPP Hospital Service. Get full ass treatment, ass checkup, ass medicine, and 24/7 DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Ass Checkup": [
+        {
+          "Service ID": "DPPHOS002"
+        },
+        {
+          "Price": "$10,000,000"
+        },
+        {
+          "Offers": "5%"
+        },
+        {
+          "Amount for Installment": "$1,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Ass Checkup"
+        },
+        {
+          "Doctor": "Dr.Daniyal Puke Paththu"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "101/A, SelfCare Avenue, Dampalla, DPP Hospital"
+        },
+        {
+          "Duration": "1 Hour"
+        },
+        {
+          "Items Included": [
+            "Full Ass Checkup",
+            "Ass Report",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Ass Checkup by DPP Hospital Service. Get a full ass checkup with report and DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "New Ass Transplant": [
+        {
+          "Service ID": "DPPHOS003"
+        },
+        {
+          "Price": "$1,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$100,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Ass Transplant"
+        },
+        {
+          "Doctor": "Dr.Daniyal Puke Paththu"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "789/C, DPP Hospital Street, Colombo 9, DPP Hospital"
+        },
+        {
+          "Duration": "7 Days"
+        },
+        {
+          "Items Included": [
+            "Brand New Ass",
+            "Full Surgery",
+            "Ass Medicine",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 20
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "365 Days"
+        },
+        {
+          "Target": "Premium Customers"
+        },
+        {
+          "About": "The New Ass Transplant by DPP Hospital Service. Get a brand new ass with full surgery, ass medicine, and 24/7 DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Diamond Ass Treatment": [
+        {
+          "Service ID": "DPPHOS004"
+        },
+        {
+          "Price": "$500,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$50,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Ass Treatment"
+        },
+        {
+          "Doctor": "Not mentioned"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "Not mentioned"
+        },
+        {
+          "Duration": "3 Days"
+        },
+        {
+          "Items Included": [
+            "Diamond Ass Checkup",
+            "Diamond Ass Medicine",
+            "24/7 DPP SelfCare App Access",
+            "Free DPP Hospital Bed"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 30
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "90 Days"
+        },
+        {
+          "Target": "Diamond Customers"
+        },
+        {
+          "About": "The Diamond Ass Treatment by DPP Hospital Service. Get diamond ass treatment, diamond ass checkup, diamond ass medicine, free DPP hospital bed, and 24/7 DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Gold Ass Treatment": [
+        {
+          "Service ID": "DPPHOS005"
+        },
+        {
+          "Price": "$250,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$25,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Ass Treatment"
+        },
+        {
+          "Doctor": "Not mentioned"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "Not mentioned"
+        },
+        {
+          "Duration": "2 Days"
+        },
+        {
+          "Items Included": [
+            "Gold Ass Checkup",
+            "Gold Ass Medicine",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 40
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "60 Days"
+        },
+        {
+          "Target": "Gold Customers"
+        },
+        {
+          "About": "The Gold Ass Treatment by DPP Hospital Service. Get gold ass treatment, gold ass checkup, gold ass medicine, and 24/7 DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Pet Ass Treatment": [
+        {
+          "Service ID": "DPPHOS006"
+        },
+        {
+          "Price": "$50,000,000"
+        },
+        {
+          "Offers": "5%"
+        },
+        {
+          "Amount for Installment": "$5,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Pet Ass Treatment"
+        },
+        {
+          "Doctor": "Not mentioned"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "Not mentioned"
+        },
+        {
+          "Duration": "1 Day"
+        },
+        {
+          "Items Included": [
+            "Pet Ass Checkup",
+            "Pet Ass Medicine",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 60
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "30 Days"
+        },
+        {
+          "Target": "Pet Owners"
+        },
+        {
+          "About": "The Pet Ass Treatment by DPP Hospital Service. Get full pet ass treatment, pet ass checkup, pet ass medicine, and DPP SelfCare App access for your pet."
+        }
+      ]
+    },
+    {
+      "Pet Ass Checkup": [
+        {
+          "Service ID": "DPPHOS007"
+        },
+        {
+          "Price": "$5,000,000"
+        },
+        {
+          "Offers": "5%"
+        },
+        {
+          "Amount for Installment": "$500,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Pet Ass Checkup"
+        },
+        {
+          "Doctor": "Not mentioned"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "Not mentioned"
+        },
+        {
+          "Duration": "1 Hour"
+        },
+        {
+          "Items Included": [
+            "Full Pet Ass Checkup",
+            "Pet Ass Report",
+            "DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Pet Owners"
+        },
+        {
+          "About": "The Pet Ass Checkup by DPP Hospital Service. Get a full pet ass checkup with pet ass report and DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Family Ass Treatment": [
+        {
+          "Service ID": "DPPHOS008"
+        },
+        {
+          "Price": "$400,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$40,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Family Ass Treatment"
+        },
+        {
+          "Doctor": "Not mentioned"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "Not mentioned"
+        },
+        {
+          "Duration": "2 Days"
+        },
+        {
+          "Items Included": [
+            "Family Ass Checkup",
+            "Family Ass Medicine",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 4
+        },
+        {
+          "Stock": 25
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "90 Days"
+        },
+        {
+          "Target": "Families"
+        },
+        {
+          "About": "The Family Ass Treatment by DPP Hospital Service. Get ass treatment for the whole family with family ass checkup, family ass medicine, and 24/7 DPP SelfCare App access."
+        }
+      ]
+    },
+    {
+      "Emergency Ass Service": [
+        {
+          "Service ID": "DPPHOS009"
+        },
+        {
+          "Price": "$200,000,000"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Amount for Installment": "$20,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Treatment Type": "Emergency Ass Service"
+        },
+        {
+          "Doctor": "Not mentioned"
+        },
+        {
+          "Hospital": "DPP Hospital Service"
+        },
+        {
+          "Address": "Not mentioned"
+        },
+        {
+          "Duration": "24 Hours"
+        },
+        {
+          "Items Included": [
+            "Emergency Ass Checkup",
+            "Emergency Ass Medicine",
+            "Free DPP Ambulance",
+            "24/7 DPP SelfCare App Access"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 20
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "1 Day"
+        },
+        {
+          "Target": "Emergency Customers"
+        },
+        {
+          "About": "The Emergency Ass Service by DPP Hospital Service. Get 24 hours emergency ass service with emergency ass checkup, emergency ass medicine, free DPP ambulance, and 24/7 DPP SelfCare App access."
+        }
+      ]
+    }
+  ],
+  "dpp_sports": {
+    "Dpp Olympic 2027 Tokyo Premium Ticket Package": [
+      {
+        "Package ID": "DPP002"
+      },
+      {
+        "Price": "$5,000,000,000,000"
+      },
+      {
+        "Offers": "10%"
+      },
+      {
+        "Amount for Installment": "$50,000,000,000"
+      },
+      {
+        "Installments": 10
+      },
+      {
+        "Items Included": [
+          "1st Class AC Seat",
+          "Free Underwear",
+          "Free Food & Beverages",
+          "Free Health Care",
+          "Treated Like a God"
+        ]
+      },
+      {
+        "Quantity": 1
+      },
+      {
+        "Stock": 50
+      },
+      {
+        "In Stock": true
+      },
+      {
+        "Validity": "2027.2.1 to 2027.2.31"
+      },
+      {
+        "Target": "DPP olympic fans"
+      },
+      {
+        "About": "The Premium Ticket Package for Dpp olympic 2027 Tokyo by DPP Company. Sit in 1st Class AC and watch all Olympic games, and become a chief guest of the Olympic, with a specially made for Olympic underwear by DPP, free food, beverages, and health care included. You will be treated like a god."
+      }
+    ],
+    "Dpp Olympic 2027 Tokyo Diamond Ticket Package": [
+      {
+        "Package ID": "DPP003"
+      },
+      {
+        "Price": "$2,500,000,000,000"
+      },
+      {
+        "Offers": "10%"
+      },
+      {
+        "Amount for Installment": "$25,000,000,000"
+      },
+      {
+        "Installments": 10
+      },
+      {
+        "Items Included": [
+          "2nd Class AC Seat",
+          "Watch 1/2 of the Olympic Games",
+          "Free Food & Beverages",
+          "Free Health Care"
+        ]
+      },
+      {
+        "Quantity": 1
+      },
+      {
+        "Stock": 100
+      },
+      {
+        "In Stock": true
+      },
+      {
+        "Validity": "2027.2.1 to 2027.2.31"
+      },
+      {
+        "Target": "DPP olympic fans"
+      },
+      {
+        "About": "The Diamond Ticket Package for Dpp olympic 2027 Tokyo by DPP Company. Sit in 2nd Class AC and watch 1/2 of the Olympic games, with free food, beverages, and health care included."
+      }
+    ],
+    "Dpp Olympic 2027 Tokyo Gold Ticket Package": [
+      {
+        "Package ID": "DPP004"
+      },
+      {
+        "Price": "$1,000,000,000,000"
+      },
+      {
+        "Offers": "10%"
+      },
+      {
+        "Amount for Installment": "$10,000,000,000"
+      },
+      {
+        "Installments": 10
+      },
+      {
+        "Items Included": [
+          "3rd Class AC Seat",
+          "Watch 10 Olympic Games",
+          "Free Beverages"
+        ]
+      },
+      {
+        "Quantity": 1
+      },
+      {
+        "Stock": 200
+      },
+      {
+        "In Stock": true
+      },
+      {
+        "Validity": "2027.2.1 to 2027.2.31"
+      },
+      {
+        "Target": "DPP olympic fans"
+      },
+      {
+        "About": "The Gold Ticket Package for Dpp olympic 2027 Tokyo by DPP Company. Sit in 3rd Class AC and watch 10 Olympic games, with free beverages included."
+      }
+    ]
+  },
+  "music_event_bookings": [
+    {
+      "DPP Music Night": [
+        {
+          "Event ID": "DPPMUS001"
+        },
+        {
+          "Event Name": "DPP Music Night"
+        },
+        {
+          "Artists": "Sarith & Surith with the NEWS"
+        },
+        {
+          "Event Type": "Live Music"
+        },
+        {
+          "Date": "2026.12.31"
+        },
+        {
+          "Time": "1.PM to 12.AM"
+        },
+        {
+          "Venue": "Nelum Pokuna Outdoor Colombo 7"
+        },
+        {
+          "Ticket Price": "Starting from $78,000,000 per Person"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Tickets Included": [
+            "Entry Ticket",
+            "Free DPP Beverage & Casino",
+            "Available - Photos with Artists"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Music Lovers"
+        },
+        {
+          "Organizer": "DPP Company"
+        },
+        {
+          "Contact": 2737373
+        },
+        {
+          "About": "Introducing DPP Music Night by DPP Company. Book your ticket and enjoy live music, DJ, dancing, and an unforgettable night with DPP."
+        }
+      ]
+    },
+    {
+      "Radin Dream Night with Lux": [
+        {
+          "Event ID": "DPPMUS002"
+        },
+        {
+          "Event Name": "Radin dream night with lux"
+        },
+        {
+          "Artists": "Radin ayiya"
+        },
+        {
+          "Event Type": "Cam show"
+        },
+        {
+          "Date": "2026.12.31"
+        },
+        {
+          "Time": "11.59 pm"
+        },
+        {
+          "Venue": "Mulleriya paddy field"
+        },
+        {
+          "Ticket Price": "Starting from $50,000,000 for 1 Person"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Tickets Included": [
+            "Entry Ticket",
+            "Free DPP Beverage & Casino",
+            "Available - Photos with Artists"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Only fans members"
+        },
+        {
+          "Organizer": "DPP Company"
+        },
+        {
+          "Contact": 2737373
+        },
+        {
+          "About": "Introducing Radin dream night with lux by DPP Company. Book your ticket and enjoy an unforgettable night with Radin ayiya and DPP."
+        }
+      ]
+    },
+    {
+      "Wamane Blaster with Hiru Tv": [
+        {
+          "Event ID": "DPPMUS003"
+        },
+        {
+          "Event Name": "Wamane blast with hiru tv"
+        },
+        {
+          "Artists": "Bonija Neshan"
+        },
+        {
+          "Event Type": "Musical show"
+        },
+        {
+          "Date": "2026.12.31"
+        },
+        {
+          "Time": "11.58pm"
+        },
+        {
+          "Venue": "Nelum pokuna ragahala"
+        },
+        {
+          "Ticket Price": "Starting from $60,000,000 for 1 Person"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Tickets Included": [
+            "Entry Ticket",
+            "Free DPP Beverage & Casino",
+            "Available - Photos with Artists"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Music loves"
+        },
+        {
+          "Organizer": "DPP Company"
+        },
+        {
+          "Contact": 2737373
+        },
+        {
+          "About": "Introducing Wamane blast with hiru tv by DPP Company. Book your ticket and enjoy live music, dancing, and an unforgettable night with DPP."
+        }
+      ]
+    },
+    {
+      "Dawala Blast": [
+        {
+          "Event ID": "DPPMUS004"
+        },
+        {
+          "Event Name": "Dawala blast"
+        },
+        {
+          "Artists": "Dawalaya"
+        },
+        {
+          "Event Type": "Musical show"
+        },
+        {
+          "Date": "2026.12.31"
+        },
+        {
+          "Time": "12.50pm"
+        },
+        {
+          "Venue": "white house america"
+        },
+        {
+          "Ticket Price": "Starting from $100,000,000 for 1 Person"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Tickets Included": [
+            "Entry Ticket",
+            "Free DPP Beverage & Casino",
+            "Available - Photos with Artists"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "American dpp fans"
+        },
+        {
+          "Organizer": "DPP Company"
+        },
+        {
+          "Contact": 2737373
+        },
+        {
+          "About": "Introducing Dawala blast by DPP Company. Book your ticket and enjoy live music, dancing, and an unforgettable day with DPP."
+        }
+      ]
+    },
+    {
+      "Golden Aura": [
+        {
+          "Event ID": "DPPMUS005"
+        },
+        {
+          "Event Name": "Golden aura"
+        },
+        {
+          "Artists": "Michael Jackson"
+        },
+        {
+          "Event Type": "Musical and dansing show"
+        },
+        {
+          "Date": "2027.3.21"
+        },
+        {
+          "Time": "7.PM to 12.AM"
+        },
+        {
+          "Venue": "New York big band rangashalawa"
+        },
+        {
+          "Ticket Price": "Starting from $150,000,000 for 1 Person"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Tickets Included": [
+            "Entry Ticket",
+            "Free DPP Beverage & Casino",
+            "Available - Photos with Artists"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Music fans"
+        },
+        {
+          "Organizer": "DPP Company"
+        },
+        {
+          "Contact": 2737373
+        },
+        {
+          "About": "Introducing Golden aura by DPP Company. Book your ticket and enjoy live music, dancing, and an unforgettable golden night with DPP."
+        }
+      ]
+    },
+    {
+      "Mass Big Bang": [
+        {
+          "Event ID": "DPPMUS006"
+        },
+        {
+          "Event Name": "Mass big bang"
+        },
+        {
+          "Artists": "Uwu shabibs"
+        },
+        {
+          "Event Type": "Misical show"
+        },
+        {
+          "Date": "2027.4.1"
+        },
+        {
+          "Time": "6.PM to 12.AM"
+        },
+        {
+          "Venue": "Mass"
+        },
+        {
+          "Ticket Price": "Starting from $200,000,000 for 1 Person"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Tickets Included": [
+            "Entry Ticket",
+            "Free DPP Beverage & Casino",
+            "Available - Photos with Artists"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Mass dpp fans"
+        },
+        {
+          "Organizer": "DPP Company"
+        },
+        {
+          "Contact": 2737373
+        },
+        {
+          "About": "Introducing Mass big bang by DPP Company. Book your ticket and enjoy live music, dancing, and an unforgettable big bang night with DPP."
+        }
+      ]
+    },
+    {
+      "Colombo Underwear fair with Tv Derana": [
+        {
+          "Event ID": "DPPMUS007"
+        },
+        {
+          "Event Name": "Colombo Underwear fair with tv derana"
+        },
+        {
+          "Artists": "Dpp crew"
+        },
+        {
+          "Event Type": "Fair"
+        },
+        {
+          "Date": "2027.2.4"
+        },
+        {
+          "Time": "9.AM to 9.PM"
+        },
+        {
+          "Venue": "Colombo bmich hall"
+        },
+        {
+          "Ticket Price": "No Ticket Price"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Tickets Included": [
+            "Entry Ticket",
+            "Free DPP Beverage & Casino",
+            "Available - Photos with Artists"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Dpp underwear fans"
+        },
+        {
+          "Organizer": "DPP Company"
+        },
+        {
+          "Contact": 2737373
+        },
+        {
+          "About": "Introducing Colombo Underwear fair with tv derana by DPP Company. Buy DPP underwear with special offers, and you can also repair your underwear at the fair. No ticket price, entry is free for all DPP underwear fans."
+        }
+      ]
+    },
+    {
+      "Free ass scanning for elders by DPP": [
+        {
+          "Event ID": "DPPMUS008"
+        },
+        {
+          "Event Name": "Free ass scanning for elders by DPP"
+        },
+        {
+          "Artists": "Athigaru Daniyal puke pattu"
+        },
+        {
+          "Event Type": "Free Service"
+        },
+        {
+          "Date": "2027.1.31 to 2028.1.1"
+        },
+        {
+          "Time": "9.AM to 5.PM"
+        },
+        {
+          "Venue": "Around the sri lanka(all branches)"
+        },
+        {
+          "Ticket Price": "Free"
+        },
+        {
+          "Offers": null
+        },
+        {
+          "Tickets Included": [
+            "Entry Ticket",
+            "Free DPP Beverage & Casino",
+            "Available - Photos with Artists"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Elders"
+        },
+        {
+          "Organizer": "DPP Company"
+        },
+        {
+          "Contact": 2737373
+        },
+        {
+          "About": "Introducing Free ass scanning for elders by DPP by DPP Company. A free service for elders at all DPP branches around Sri Lanka."
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "Premium Package": [
+        {
+          "Package ID": "DPPPKG001"
+        },
+        {
+          "Price": "$1,500,000,000,000"
+        },
+        {
+          "Offers": "10%"
+        },
+        {
+          "Amount for Installment": "$15,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Items Included": [
+            "30% off at DPPonline Store",
+            "65% off for DPP Transport",
+            "Any Customized 10 items for $150,350",
+            "GOLD DPP SelfCare Insurance FREE"
+          ]
+        },
+        {
+          "Quantity": 3
+        },
+        {
+          "Stock": 50
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "90 Days"
+        },
+        {
+          "Target": "Long Time Customers"
+        },
+        {
+          "About": "The ultimate DPP benefits package. Enjoy 30% off at the DPPonline Store, a massive 65% off for DPP Transport, and get any 10 customized items for only $150,350. Plus, receive GOLD DPP SelfCare Insurance completely FREE for full protection and peace of mind."
+        }
+      ]
+    },
+    {
+      "Diamond Package": [
+        {
+          "Package ID": "DPPPKG002"
+        },
+        {
+          "Price": "$1,000,000,000,000"
+        },
+        {
+          "Offers": "9%"
+        },
+        {
+          "Amount for Installment": "$10,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Items Included": [
+            "25% off at DPPonline Store",
+            "55% off for DPP Transport",
+            "Any Customized 8 items for $150,350",
+            "50% off for DPP SelfCare Insurance"
+          ]
+        },
+        {
+          "Quantity": 3
+        },
+        {
+          "Stock": 75
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "75 Days"
+        },
+        {
+          "Target": "Special Customers"
+        },
+        {
+          "About": "The shining DPP Diamond benefits package. Enjoy 25% off at the DPPonline Store, a huge 55% off for DPP Transport, and get any 8 customized items for only $150,350. Plus, get 50% off for DPP SelfCare Insurance."
+        }
+      ]
+    },
+    {
+      "Platinum Package": [
+        {
+          "Package ID": "DPPPKG003"
+        },
+        {
+          "Price": "$750,000,000,000"
+        },
+        {
+          "Offers": "8%"
+        },
+        {
+          "Amount for Installment": "$7,500,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Items Included": [
+            "20% off at DPPonline Store",
+            "45% off for DPP Transport",
+            "Any Customized 6 items for $150,350",
+            "25% off for DPP SelfCare Insurance"
+          ]
+        },
+        {
+          "Quantity": 2
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "60 Days"
+        },
+        {
+          "Target": "New Customers"
+        },
+        {
+          "About": "The powerful DPP Platinum benefits package. Enjoy 20% off at the DPPonline Store, a big 45% off for DPP Transport, and get any 6 customized items for only $150,350. Plus, get 25% off for DPP SelfCare Insurance."
+        }
+      ]
+    },
+    {
+      "Gold Package": [
+        {
+          "Package ID": "DPPPKG004"
+        },
+        {
+          "Price": "$500,000,000,000"
+        },
+        {
+          "Offers": "7%"
+        },
+        {
+          "Amount for Installment": "$5,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Items Included": [
+            "15% off at DPPonline Store",
+            "35% off for DPP Transport",
+            "Any Customized 5 items for $150,350",
+            "10% off for DPP SelfCare Insurance"
+          ]
+        },
+        {
+          "Quantity": 2
+        },
+        {
+          "Stock": 150
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "45 Days"
+        },
+        {
+          "Target": "Challange Winners"
+        },
+        {
+          "About": "The royal DPP Gold benefits package. Enjoy 15% off at the DPPonline Store, 35% off for DPP Transport, and get any 5 customized items for only $150,350. Plus, get 10% off for DPP SelfCare Insurance."
+        }
+      ]
+    },
+    {
+      "Silver Package": [
+        {
+          "Package ID": "DPPPKG005"
+        },
+        {
+          "Price": "$250,000,000,000"
+        },
+        {
+          "Offers": "6%"
+        },
+        {
+          "Amount for Installment": "$2,500,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Items Included": [
+            "10% off at DPPonline Store",
+            "25% off for DPP Transport",
+            "Any Customized 3 items for $150,350",
+            "DPP SelfCare Insurance Not Included"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 200
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "30 Days"
+        },
+        {
+          "Target": "For Giveaways"
+        },
+        {
+          "About": "The smart DPP Silver benefits package. Enjoy 10% off at the DPPonline Store, 25% off for DPP Transport, and get any 3 customized items for only $150,350. DPP SelfCare Insurance is not included in this package and must be purchased separately."
+        }
+      ]
+    },
+    {
+      "Bronze Package": [
+        {
+          "Package ID": "DPPPKG006"
+        },
+        {
+          "Price": "$100,000,000,000"
+        },
+        {
+          "Offers": "5%"
+        },
+        {
+          "Amount for Installment": "$1,000,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Items Included": [
+            "5% off at DPPonline Store",
+            "15% off for DPP Transport",
+            "Any Customized 2 items for $150,350",
+            "DPP SelfCare Insurance Not Included"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 300
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "15 Days"
+        },
+        {
+          "Target": "Free for Special Payments"
+        },
+        {
+          "About": "The starter DPP Bronze benefits package. Enjoy 5% off at the DPPonline Store, 15% off for DPP Transport, and get any 2 customized items for only $150,350. DPP SelfCare Insurance is not included in this package and must be purchased separately."
+        }
+      ]
+    },
+    {
+      "Basic Package": [
+        {
+          "Package ID": "DPPPKG007"
+        },
+        {
+          "Price": "$50,000,000,000"
+        },
+        {
+          "Offers": "4%"
+        },
+        {
+          "Amount for Installment": "$500,000,000"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Items Included": [
+            "3% off at DPPonline Store",
+            "10% off for DPP Transport",
+            "Any Customized 1 item for $150,350",
+            "DPP SelfCare Insurance Not Included"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 500
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "7 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The simple DPP Basic benefits package for beginners. Enjoy 3% off at the DPPonline Store, 10% off for DPP Transport, and get any 1 customized item for only $150,350. DPP SelfCare Insurance is not included in this package and must be purchased separately."
+        }
+      ]
+    },
+    {
+      "Jack Daniel's Nectar Package": [
+        {
+          "Package ID": "DPPBEVPKG001"
+        },
+        {
+          "Price": "BTC 60,000.00"
+        },
+        {
+          "Offers": "20%"
+        },
+        {
+          "Amount for Installment": "BTC 600.00"
+        },
+        {
+          "Installments": 10
+        },
+        {
+          "Items Included": [
+            "Jack Daniel's Nectar Black - 1L",
+            "Jack Daniel's Nectar Red - 1L",
+            "Jack Daniel's Nectar White - 1L"
+          ]
+        },
+        {
+          "Quantity": 1
+        },
+        {
+          "Stock": 100
+        },
+        {
+          "In Stock": true
+        },
+        {
+          "Validity": "90 Days"
+        },
+        {
+          "Target": "Beginners"
+        },
+        {
+          "About": "The Jack Daniel's Nectar Package by DPP. Includes all Jack Daniel's Nectar categories, 1L each: Black 1L, Red 1L, and White 1L. Total volume 3L, Jack Daniel's flavor, with a dizziness effect for 24 hours."
+        }
+      ]
+    }
+  ],
+  "third_party_sponsers": [
+    {
+      "Only Radins Cam Show": [
+        {
+          "Name": "Radin Wathsala"
+        },
+        {
+          "Membership": "Premium"
+        },
+        {
+          "Address": "Kirimetimulla"
+        },
+        {
+          "Service": "Advertisements"
+        },
+        {
+          "Monthly Payment for Service": "$96,200"
+        },
+        {
+          "Registration Date": 2023
+        }
+      ]
+    },
+    {
+      "Kapila Fish House": [
+        {
+          "Name": "Kapila Undukapuchcha"
+        },
+        {
+          "Address": "Udukawa"
+        },
+        {
+          "Service": "Advertisement"
+        },
+        {
+          "Monthly Payment for Service": "$50,000"
+        },
+        {
+          "Registration Date": 1995
+        }
+      ]
+    },
+    {
+      "Lux Soap": [
+        {
+          "Name": "Lux company"
+        },
+        {
+          "Address": "Colombo"
+        },
+        {
+          "Service": "Advertisement"
+        },
+        {
+          "Monthly Payment for Service": "$500"
+        },
+        {
+          "Registration Date": 2025
+        }
+      ]
+    },
+    {
+      "Sugath Coffin House & Services": [
+        {
+          "Name": "Sugath Ayya"
+        },
+        {
+          "Address": "Malimbada"
+        },
+        {
+          "Service": "Advertisement"
+        },
+        {
+          "Monthly Payment for Service": "$78,500"
+        },
+        {
+          "Registration Date": 2020
+        }
+      ]
+    },
+    {
+      "Gerri Banda": [
+        {
+          "Name": "Ashen Bandara"
+        },
+        {
+          "Address": "Unknown"
+        },
+        {
+          "Service": "Security services"
+        },
+        {
+          "Monthly Payment for Service": "$10,372,000"
+        },
+        {
+          "Registration Date": 2020
+        }
+      ]
+    },
+    {
+      "Ailens(mass)": [
+        {
+          "Name": "Uwu shabibs"
+        },
+        {
+          "Address": "Mass"
+        },
+        {
+          "Service": "Advertisement"
+        },
+        {
+          "Monthly Payment for Service": "$203,800"
+        },
+        {
+          "Registration Date": 1750
+        }
+      ]
+    },
+    {
+      "Isis": [
+        {
+          "Name": "Mohomud Ali Kasba"
+        },
+        {
+          "Address": "Pakistan"
+        },
+        {
+          "Service": "Money funds"
+        },
+        {
+          "Monthly Payment for Service": "$1,000,400"
+        },
+        {
+          "Registration Date": 2010
+        }
+      ]
+    },
+    {
+      "Natzi Society": [
+        {
+          "Name": "Adolf Hitler"
+        },
+        {
+          "Address": "Germany"
+        },
+        {
+          "Service": "Advertisements"
+        },
+        {
+          "Monthly Payment for Service": "$10,000"
+        },
+        {
+          "Registration Date": 1945
+        }
+      ]
+    },
+    {
+      "Pakgediya": [
+        {
+          "Name": "Dana Raja"
+        },
+        {
+          "Address": "Madakalapuwa"
+        },
+        {
+          "Service": "Poop Eater / Toilet"
+        },
+        {
+          "Monthly Payment for Service": "$14,000"
+        },
+        {
+          "Registration Date": 2003
+        }
+      ]
+    }
+  ]
+}
