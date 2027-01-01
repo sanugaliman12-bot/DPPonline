@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DPPonline</title>
+<style>
+  :root[data-theme="dark"] {
+    --bg:#111; --panel:#1c1c1c; --btn:#222; --border:#444; --sub:#2a2a2a;
+    --txt:#fff; --muted:#8ab4f8; --accent:#2d6cdf; --danger:#c0392b; --ok:#27ae60;
+    --topbar:#181818; --notif:#1f2937; --sidebar:#161616;
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f6f9; --panel:#ffffff; --btn:#e9eef5; --border:#cfd8e3; --sub:#dde4ee;
+    --txt:#111827; --muted:#1d4ed8; --accent:#2563eb; --danger:#dc2626; --ok:#16a34a;
+    --topbar:#ffffff; --notif:#e0f2fe; --sidebar:#ffffff;
+  }
+  * { box-sizing:border-box; }
+  body { font-family: Arial, sans-serif; background:var(--bg); color:var(--txt); margin:0; padding:0; min-height:100vh; }
+  .menu-btn { position:fixed; top:14px; left:14px; z-index:1001; width:42px; height:42px; border-radius:10px; background:var(--btn); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; font-size:22px; cursor:pointer; color:var(--txt); }
+  .sidebar-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:1000; display:none; }
+  .sidebar-overlay.open { display:block; }
+  .sidebar-panel { width:240px; height:100%; background:var(--sidebar); border-right:1px solid var(--border); padding:65px 14px 20px 14px; display:flex; flex-direction:column; gap:10px; }
+  .sidebar-title { font-weight:bold; font-size:16px; margin-bottom:8px; color:var(--muted); border-bottom:1px solid var(--border); padding-bottom:8px; }
+  .sidebar-item { padding:12px 10px; border-radius:10px; background:var(--btn); border:1px solid var(--border); cursor:pointer; font-size:14px; display:flex; align-items:center; }
+  .main-area { padding:15px 20px 60px 20px; }
+  .statusbar { display:flex; align-items:center; justify-content:space-between; background:var(--topbar); border:1px solid var(--border); border-radius:12px; padding:8px 12px; margin-bottom:10px; margin-left:52px; gap:10px; }
+  .sb-left { display:flex; align-items:center; gap:8px; cursor:pointer; }
+  .sb-logo { width:34px; height:34px; background:#fff; border-radius:8px; padding:4px; display:flex; align-items:center; justify-content:center; }
+  .sb-logo svg { width:100%; height:100%; }
+  .sb-right { display:flex; align-items:center; gap:8px; font-size:13px; }
+  .sb-user { font-weight:bold; cursor:pointer; padding:4px 8px; border-radius:8px; border:1px solid var(--border); background:var(--btn); }
+  .sb-role { color:var(--muted); font-size:12px; }
+  .sb-btn { width:auto; padding:6px 10px; margin:0; font-size:14px; border-radius:8px; }
+  .notif-btn { display:flex; align-items:center; gap:6px; position:relative; }
+  .notif-dot { position:absolute; top:-5px; right:-5px; background:var(--danger); color:#fff; font-size:10px; font-weight:bold; border-radius:50%; padding:2px 5px; }
+  .notifbar { background:var(--notif); border:1px solid var(--border); border-radius:10px; padding:8px 12px; margin-bottom:14px; font-size:13px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  h2 { text-align:center; font-weight:700; margin:10px 0 16px 0; }
+  .hello { text-align:center; margin-bottom:16px; }
+  .hello h1 { margin:0; font-size:22px; }
+  .hello p { margin:4px 0 0 0; color:var(--muted); font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; margin-bottom:14px; }
+  .box { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:18px 14px; text-align:center; cursor:pointer; font-weight:600; font-size:15px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; min-height:92px; }
+  .box .badge { background:var(--accent); color:#fff; font-size:11px; border-radius:20px; padding:2px 8px; font-weight:bold; }
+  .box.danger { border-color:var(--danger); color:var(--danger); }
+  button { width:100%; padding:14px; margin:8px 0; font-size:16px; background:var(--btn); color:var(--txt); border:1px solid var(--border); border-radius:10px; text-align:left; cursor:pointer; }
+  input, select, textarea { width:100%; padding:12px; margin:8px 0; background:var(--btn); color:var(--txt); border:1px solid var(--border); border-radius:10px; font-size:15px; }
+  input.err { border:2px solid var(--danger); }
+  .err-msg { color:var(--danger); font-size:12px; margin:-4px 0 8px 0; }
+  textarea { height:260px; font-family:monospace; font-size:13px; }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:15px; margin:10px 0; word-break:break-word; }
+  .row { display:flex; justify-content:space-between; border-bottom:1px solid var(--sub); padding:10px 0; gap:12px; }
+  .row:last-child { border-bottom:none; }
+  .row-key { color:var(--muted); font-weight:bold; min-width:120px; text-align:left; }
+  .row-val { text-align:left; flex:1; white-space:pre-wrap; }
+  .btn-primary { background:var(--accent); color:#fff; border-color:var(--accent); text-align:center; font-weight:bold; }
+  .btn-danger { background:var(--danger); color:#fff; border-color:var(--danger); text-align:center; font-weight:bold; }
+  .btn-ok { background:var(--ok); color:#fff; border-color:var(--ok); text-align:center; font-weight:bold; }
+  .status-bar { height:8px; background:var(--sub); border-radius:10px; overflow:hidden; margin:8px 0; }
+  .status-fill { height:100%; background:var(--accent); transition:width 0.4s; }
+  .small-muted { font-size:12px; color:var(--muted); margin:4px 0; }
+  .login-wrap { max-width:420px; margin:0 auto; padding-top:20px; }
+  .logo-box { background:#fff; border-radius:16px; padding:16px; margin:10px auto 16px auto; max-width:160px; text-align:center; }
+  .logo-box svg { width:100%; height:auto; display:block; }
+  .chart-wrap { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:15px; margin:10px 0; }
+  .chart-bar { display:flex; align-items:center; gap:8px; margin:6px 0; font-size:13px; }
+  .chart-bar-fill { height:16px; background:var(--accent); border-radius:4px; }
+  .bell-icon { width:18px; height:18px; fill:currentColor; vertical-align:middle; display:inline-block; }
+  .ui-icon { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; display:inline-block; vertical-align:middle; margin-right:6px; }
+  .page-head { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+  .top-back-btn { width:auto; padding:8px 12px; margin:0; border-radius:10px; background:var(--btn); border:1px solid var(--border); color:var(--txt); cursor:pointer; font-size:14px; }
+  .version-footer { text-align:center; color:#888; font-size:12px; margin-top:24px; }
+  .ai-fab { position:fixed; right:18px; bottom:18px; z-index:2000; width:58px; height:58px; border-radius:50%; background:var(--accent); color:#fff; border:2px solid var(--border); display:flex; align-items:center; justify-content:center; box-shadow:0 6px 20px rgba(0,0,0,0.45); cursor:grab; user-select:none; touch-action:none; }
+  .ai-fab:active { cursor:grabbing; transform:scale(0.95); }
+  .ai-fab svg { width:28px; height:28px; fill:#fff; pointer-events:none; }
+  .ai-panel { position:fixed; right:18px; bottom:88px; z-index:2001; width:min(340px, calc(100vw - 36px)); max-height:70vh; background:var(--panel); border:1px solid var(--border); border-radius:16px; box-shadow:0 10px 30px rgba(0,0,0,0.55); display:none; flex-direction:column; overflow:hidden; }
+  .ai-panel.open { display:flex; }
+  .ai-head { background:var(--topbar); padding:12px 14px; font-weight:bold; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; }
+  .ai-body { padding:12px; overflow-y:auto; flex:1; font-size:13px; }
+  .ai-msg { margin:8px 0; padding:10px 12px; border-radius:10px; max-width:85%; white-space:pre-wrap; }
+  .ai-msg.user { background:var(--accent); color:#fff; margin-left:auto; }
+  .ai-msg.bot { background:var(--btn); border:1px solid var(--border); }
+  .ai-foot { display:flex; gap:8px; padding:10px; border-top:1px solid var(--border); }
+  .ai-foot input { margin:0; flex:1; }
+  .ai-foot button { width:auto; margin:0; padding:10px 14px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="menu-btn" onclick="toggleSidebar()">≡</div>
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="closeSidebar()">
+  <div class="sidebar-panel" onclick="event.stopPropagation()">
+    <div class="sidebar-title">Libary</div>
+    <div class="sidebar-item" onclick="closeSidebar(); mainMenu()">
+      <svg class="ui-icon" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> Home
+    </div>
+    <div class="sidebar-item" onclick="closeSidebar(); profileScreen()">
+      <svg class="ui-icon" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> My Profile
+    </div>
+    <div class="sidebar-item" onclick="closeSidebar(); notifCenterScreen()">
+      <svg class="ui-icon" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg> Notifications
+    </div>
+    <div class="sidebar-item" onclick="closeSidebar(); toggleTheme()">
+      ☀ Theme Toggle
+    </div>
+    <div class="sidebar-item" onclick="closeSidebar(); logout()">
+      <svg class="ui-icon" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Logout
+    </div>
+  </div>
+</div>
+
+<div class="ai-fab" id="ai-fab" title="AI Help">
+  <svg viewBox="0 0 24 24"><path d="M12 2a2 2 0 0 1 2 2v2h3a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-1v2a2 2 0 1 1-4 0v-2h-4v2a2 2 0 1 1-4 0v-2H7a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h1V4a2 2 0 0 1 2-2h2zm-3 8a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm6 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
+</div>
+<div class="ai-panel" id="ai-panel">
+  <div class="ai-head">
+    <span>DPP AI Assistant</span>
+    <span onclick="toggleAI()" style="cursor:pointer;padding:2px 8px">✕</span>
+  </div>
+  <div class="ai-body" id="ai-body"></div>
+  <div class="ai-foot">
+    <input id="ai-in" placeholder="Ask how to use the app..." autocorrect="off" autocapitalize="off" autocomplete="off">
+    <button class="btn-primary" onclick="aiSend()">Send</button>
+  </div>
+</div>
+
+<div class="main-area">
+  <div id="topbar-slot"></div>
+  <div id="notifbar-slot"></div>
+  <div id="app"></div>
+  <div class="version-footer" id="version-footer"></div>
+</div>
+
+<script>
+let DB = {};
+let USER = null;
+let CART = JSON.parse(localStorage.getItem("dpp_cart") || "[]");
+let ORDERS = JSON.parse(localStorage.getItem("dpp_orders") || "[]");
+let THEME = localStorage.getItem("dpp_theme") || "dark";
+let NOTIF = String(localStorage.getItem("dpp_notif") || "Welcome to DPPonline!");
+let NOTIF_HISTORY = JSON.parse(localStorage.getItem("dpp_notif_history") || "[]");
+let SETTINGS = JSON.parse(localStorage.getItem("dpp_settings") || JSON.stringify({ transportPct: 15, handlingFee: 250, minHours: 1, maxDays: 60 }));
+let VERSION = localStorage.getItem("dpp_version") || "27.11";
+const ADMIN_EMAIL = "pukepaththu@gmail.com";
+document.documentElement.setAttribute("data-theme", THEME);
+
+const app = document.getElementById("app");
+const topSlot = document.getElementById("topbar-slot");
+const notifSlot = document.getElementById("notifbar-slot");
+const versionFooter = document.getElementById("version-footer");
+
+const LOGO_SVG = `<svg viewBox="0 0 300 240" xmlns="http://www.w3.org/2000/svg"><g fill="#000" font-family="Arial Black, Impact, sans-serif" font-weight="900"><text x="150" y="85" font-size="76" text-anchor="middle" letter-spacing="4">DPP</text><text x="150" y="165" font-size="66" text-anchor="middle" letter-spacing="1">Online</text></g><text x="150" y="210" font-size="18" text-anchor="middle" fill="#222" font-family="Arial, sans-serif" font-weight="300">the DPP company</text></svg>`;
+const ICON_CART = `<svg class="ui-icon" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>`;
+const ICON_TRACK = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>`;
+const ICON_COUPON = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M20 12a2 2 0 0 1 2-2V6H2v4a2 2 0 0 1 0 4v4h20v-4a2 2 0 0 1-2-2z"/><line x1="9" y1="9" x2="15" y2="15"/></svg>`;
+const ICON_BELL = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>`;
+const ICON_PROFILE = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`;
+const ICON_ADMIN = `<svg class="ui-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>`;
+const ICON_MEMBER = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`;
+const ICON_SHOP = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>`;
+const ICON_SHIELD = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`;
+const ICON_BOX = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>`;
+const ICON_HOSP = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M10 11h4"/><path d="M12 9v4"/></svg>`;
+const ICON_MUSIC = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`;
+const ICON_STAR = `<svg class="ui-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
+const ICON_SPORT = `<svg class="ui-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`;
+const ICON_CHART = `<svg class="ui-icon" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>`;
+const ICON_CHAT = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`;
+const ICON_OUT = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>`;
+const ICON_YOUTUBE = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>`;
+const ICON_WHATSAPP = `<svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>`;
+const BELL_SVG = `<svg class="bell-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5S10.5 3.17 10.5 4v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>`;
+
+function bumpVersion() {
+  const parts = VERSION.split(".").map(Number);
+  let major = parts[0], minor = parts[1] || 0;
+  minor += 1;
+  if (minor > 99) { major += 1; minor = 0; }
+  VERSION = `${major}.${String(minor).padStart(2,"0")}`;
+  localStorage.setItem("dpp_version", VERSION);
+  renderVersion();
+}
+function renderVersion() {
+  versionFooter.textContent = `DPPonline — Version V.${VERSION}`;
+}
+
+function toggleSidebar() { document.getElementById("sidebar-overlay").classList.toggle("open"); }
+function closeSidebar() { document.getElementById("sidebar-overlay").classList.remove("open"); }
+function toggleTheme() { THEME = THEME === "dark" ? "light" : "dark"; localStorage.setItem("dpp_theme", THEME); document.documentElement.setAttribute("data-theme", THEME); if (USER) mainMenu(); else loginScreen(); }
+
+function setNotif(msg) {
+  NOTIF = String(msg || "");
+  localStorage.setItem("dpp_notif", NOTIF);
+  NOTIF_HISTORY.unshift({ msg: NOTIF, time: new Date().toLocaleString(), read: false });
+  if (NOTIF_HISTORY.length > 30) NOTIF_HISTORY.pop();
+  localStorage.setItem("dpp_notif_history", JSON.stringify(NOTIF_HISTORY));
+  renderNotif();
+}
+function unreadNotifCount() { return NOTIF_HISTORY.filter(n => !n.read).length; }
+function markAllNotifRead() {
+  NOTIF_HISTORY.forEach(n => n.read = true);
+  localStorage.setItem("dpp_notif_history", JSON.stringify(NOTIF_HISTORY));
+  renderNotif();
+}
+function renderNotif() {
+  if (!USER) { notifSlot.innerHTML = ""; return; }
+  const unread = unreadNotifCount();
+  notifSlot.innerHTML = `<div class="notifbar"><span>${String(NOTIF || "")}</span><button style="width:auto;margin:0;padding:4px 10px;font-size:12px" onclick="markAllNotifRead(); setNotif('All caught up.')">✕ ${unread ? `(${unread})` : ""}</button></div>`;
+}
+function notifCenterScreen() {
+  const rows = NOTIF_HISTORY.length
+    ? NOTIF_HISTORY.map(n => `<div class="row"><span class="row-key">${n.read ? "Read" : "New"}</span><span class="row-val">${n.msg}<br><span class="small-muted">${n.time}</span></span></div>`).join("")
+    : `<div class="card">No notifications yet.</div>`;
+  show("Notifications", [], `<div class="card">${rows}</div>`, mainMenu);
+}
+
+async function api(path, opts={}) {
+  const res = await fetch(path, { credentials:'same-origin', headers:{'Content-Type':'application/json'}, ...opts });
+  return res.json();
+}
+
+function renderTopbar() {
+  if (!USER) { topSlot.innerHTML = ""; return; }
+  const unread = unreadNotifCount();
+  const badge = unread ? `<span class="notif-dot">${unread}</span>` : "";
+  topSlot.innerHTML = `
+    <div class="statusbar">
+      <div class="sb-left" onclick="mainMenu()">
+        <div class="sb-logo">${LOGO_SVG}</div>
+      </div>
+      <div class="sb-right">
+        <span class="sb-user" onclick="profileScreen()">${USER.username} : <span class="sb-role">${USER.role.toUpperCase()}</span></span>
+        <button class="sb-btn notif-btn" onclick="notifCenterScreen()">${BELL_SVG}${badge}</button>
+        <button class="sb-btn" onclick="toggleTheme()">${THEME === "dark" ? "☀" : "☾"}</button>
+        <button class="sb-btn btn-danger" onclick="logout()">Logout</button>
+      </div>
+    </div>`;
+}
+
+function show(title, buttons, extra="", backFn=null, showTop=true) {
+  if (showTop) { renderTopbar(); renderNotif(); } else { topSlot.innerHTML = ""; notifSlot.innerHTML = ""; }
+  extra = (extra && typeof extra === "string") ? extra : "";
+  const backBtnHTML = backFn ? `<div class="page-head"><button class="top-back-btn" onclick="window._currentBack()">← Back</button></div>` : "";
+  window._currentBack = backFn || mainMenu;
+  app.innerHTML = backBtnHTML + `<h2>${title}</h2>` + extra;
+  buttons.forEach(([label, fn, cls]) => {
+    const b = document.createElement("button");
+    b.innerHTML = label;
+    if(cls) b.className = cls;
+    b.onclick = fn;
+    app.appendChild(b);
+  });
+  window.scrollTo(0, 0);
+}
+
+function showGrid(title, boxes, extra="", hello="", backFn=null) {
+  renderTopbar(); renderNotif();
+  extra = (extra && typeof extra === "string") ? extra : "";
+  hello = (hello && typeof hello === "string") ? hello : "";
+  const backBtnHTML = backFn ? `<div class="page-head"><button class="top-back-btn" onclick="window._currentBack()">← Back</button></div>` : "";
+  window._currentBack = backFn || mainMenu;
+  let html = backBtnHTML + hello + `<h2>${title}</h2>` + extra + `<div class="grid">`;
+  boxes.forEach(([label, fn, cls, badge]) => { html += `<div class="box ${cls||''}"><div>${label}</div>${badge ? `<span class="badge">${badge}</span>` : ""}</div>`; });
+  html += `</div>`;
+  app.innerHTML = html;
+  const boxEls = app.querySelectorAll(".box");
+  boxes.forEach(([, fn], i) => { boxEls[i].onclick = fn; });
+  window.scrollTo(0, 0);
+}
+
+function detailsHTML(obj) {
+  let merged = {};
+  if (Array.isArray(obj)) { obj.forEach(piece => { if (piece && typeof piece === "object") Object.assign(merged, piece); }); }
+  else if (obj && typeof obj === "object") {
+    Object.entries(obj).forEach(([k, v]) => {
+      if (v && typeof v === "object" && !Array.isArray(v) && Object.keys(v).length === 1) {
+        const inner = Object.values(v)[0];
+        if (inner && typeof inner === "object") { Object.assign(merged, inner); return; }
+      }
+      merged[k] = v;
+    });
+  }
+  const FIELD_ORDER = ["Surname","First Name","Last Name","Name","Address","Position","Nicknames","Underwear","Beverage ID","Service ID","Package ID","Event ID","Event Name","Price","Ticket Price","Offers","Offeres","Amount for Installment","Installments","Type","Flavor","Volume","Duration","Doctor","Hospital","Coverage Amount","Coverage Type","Items Included","Tickets Included","Quantity","Stock","In Stock","Validity","Target","Organizer","Contact","Membership","Service","Monthly Payment for Service","Registration Date","Date","Time","Venue","Event Type","Artists","About"];
+  const keys = Object.keys(merged).sort((a,b) => {
+    let ia = FIELD_ORDER.indexOf(a); if(ia === -1) ia = 999;
+    let ib = FIELD_ORDER.indexOf(b); if(ib === -1) ib = 999;
+    return ia - ib;
+  });
+  return keys.map(k => {
+    const v = merged[k];
+    if (v === null || v === undefined || v === "null" || v === "") return "";
+    const val = Array.isArray(v) ? "• " + v.join("\n• ") : String(v);
+    return `<div class="row"><span class="row-key">${k}</span><span class="row-val">${val}</span></div>`;
+  }).join("");
+}
+
+function memberDetailsHTML(list) { if (!list || !list.length) return `<div class="card">No data.</div>`; return `<div class="card">${detailsHTML(list)}</div>`; }
+function getName(item) { if (Array.isArray(item)) { for (const p of item) { if (p.Underwear) return p.Underwear; if (p.Name) return p.Name; } return Object.keys(item[0] || {})[0] || "Item"; } return Object.keys(item)[0] || "Item"; }
+function parsePrice(p) { if (!p) return 0; const m = String(p).replace(/,/g, "").match(/[\d.]+/); return m ? parseFloat(m[0]) : 0; }
+function money(n) { return "$" + Number(n).toLocaleString("en-US", { maximumFractionDigits: 2 }); }
+function saveCart() { localStorage.setItem("dpp_cart", JSON.stringify(CART)); }
+function saveOrders() { localStorage.setItem("dpp_orders", JSON.stringify(ORDERS)); }
+
+function addToCart(name, priceStr) {
+  if (!USER || USER.role !== "customer") { alert("Only customers can add items to cart."); return; }
+  const found = CART.find(c => c.name === name);
+  if (found) found.qty += 1;
+  else CART.push({ name, price: parsePrice(priceStr), qty: 1 });
+  saveCart(); setNotif(`Added "${name}" to cart`); alert(`Added "${name}" to cart`);
+}
+
+function loginScreen(msg="") {
+  topSlot.innerHTML = ""; notifSlot.innerHTML = "";
+  app.innerHTML = `<div class="login-wrap"><div class="logo-box">${LOGO_SVG}</div><h2>Login</h2><input id="u" placeholder="Username" autocorrect="off" autocapitalize="off" autocomplete="off" spellcheck="false"><input id="p" type="password" placeholder="Password" autocorrect="off" autocapitalize="off" autocomplete="off" spellcheck="false">${msg ? `<div class="card" style="color:var(--danger)">${msg}</div>` : ""}<button class="btn-primary" onclick="doLogin()">Login</button><button onclick="registerScreen()">No account? Register</button></div>`;
+}
+function registerScreen(msg="") {
+  topSlot.innerHTML = ""; notifSlot.innerHTML = "";
+  app.innerHTML = `<div class="login-wrap"><div class="logo-box">${LOGO_SVG}</div><h2>Register</h2><input id="ru" placeholder="Username (min 3 chars)" autocorrect="off" autocapitalize="off" autocomplete="off" spellcheck="false"><input id="rp" type="password" placeholder="Password (min 6 chars)" autocorrect="off" autocapitalize="off" autocomplete="off" spellcheck="false">${msg ? `<div class="card" style="color:var(--danger)">${msg}</div>` : ""}<button class="btn-primary" onclick="doRegister()">Register</button><button class="top-back-btn" onclick="loginScreen()">← Back</button></div>`;
+}
+
+async function doLogin() {
+  const u = document.getElementById("u").value.trim();
+  const p = document.getElementById("p").value.trim();
+  if(u.length < 3 || p.length < 6) { loginScreen("Username ≥3 chars, password ≥6 chars"); return; }
+  const r = await api("/api/login", { method:"POST", body: JSON.stringify({username:u, password:p}) });
+  if(r.error) { loginScreen(String(r.error)); return; }
+  USER = r; await loadDB(); mainMenu();
+}
+
+async function doRegister() {
+  const u = document.getElementById("ru").value.trim();
+  const p = document.getElementById("rp").value.trim();
+  if(u.length < 3 || p.length < 6) { registerScreen("Username ≥3 chars, password ≥6 chars"); return; }
+  const r = await api("/api/register", { method:"POST", body: JSON.stringify({username:u, password:p}) });
+  if(r.error) { registerScreen(String(r.error)); return; }
+  const lr = await api("/api/login", { method:"POST", body: JSON.stringify({username:u, password:p}) });
+  if(lr.error) { loginScreen(String(lr.error)); return; }
+  USER = lr; await loadDB();
+  alert(`Welcome! Your 15% discount coupon: ${USER.coupon}`);
+  setNotif(`Your free coupon: ${USER.coupon} (15% off)`);
+  mainMenu();
+}
+
+async function loadDB() { const d = await api("/api/db"); if(!d.error) DB = d; }
+async function logout() { await api("/api/logout", { method:"POST" }); USER = null; DB = {}; loginScreen(); }
+
+function profileScreen() {
+  let extra = `<div class="card">${detailsHTML({ Username: USER.username, Role: USER.role, Coupon: USER.coupon || "None" })}</div>`;
+  if (USER.role === "customer") {
+    extra += `<input id="pf_phone" placeholder="Telephone (optional)" value="${USER.phone || ''}" autocorrect="off"><input id="pf_email" placeholder="Email (optional)" value="${USER.email || ''}" autocorrect="off"><input id="pf_addr" placeholder="Address (optional)" value="${USER.address || ''}" autocorrect="off"><button class="btn-primary" onclick="saveProfile()">Save Profile Info</button>`;
+  }
+  extra += `<input id="cur_p" type="password" placeholder="Current password"><input id="new_p" type="password" placeholder="New password (min 6)"><button class="btn-primary" onclick="changePassword()">Change Password</button>`;
+  show("My Profile", [], extra, mainMenu);
+}
+
+async function saveProfile() {
+  const phone = document.getElementById("pf_phone").value.trim();
+  const email = document.getElementById("pf_email").value.trim();
+  const addr = document.getElementById("pf_addr").value.trim();
+  const r = await api("/api/profile", { method:"POST", body: JSON.stringify({ phone, email, address: addr }) });
+  if(r.error) { alert(String(r.error)); return; }
+  USER.phone = phone; USER.email = email; USER.address = addr;
+  setNotif("Profile updated successfully."); alert("Profile saved");
+  bumpVersion();
+}
+
+async function changePassword() {
+  const cur = document.getElementById("cur_p").value.trim();
+  const nw = document.getElementById("new_p").value.trim();
+  if(nw.length < 6) { alert("New password must be at least 6 characters"); return; }
+  const r = await api("/api/change-password", { method:"POST", body: JSON.stringify({ current_password: cur, new_password: nw }) });
+  if(r.error) { alert(String(r.error)); return; }
+  setNotif("Password reset successfully"); alert("Password changed");
+  bumpVersion();
+}
+
+function mainMenu() {
+  const cartCount = CART.reduce((s, c) => s + c.qty, 0);
+  const descs = ["Welcome back! Here is what is happening at DPP today.","Fresh stocks added — check Stocks & Purchases.","Don't forget your 15% coupon at checkout!","Track your package anytime from the menu."];
+  const desc = descs[Math.floor(Math.random() * descs.length)];
+  const hello = `<div class="hello"><h1>Hello ${USER.username}!</h1><p>${desc}</p></div>`;
+  const adminBoxes = (USER.role === "admin") ? [
+    [ICON_ADMIN + " Admin Edit DB", adminEdit],
+    [ICON_ADMIN + " Admin App Settings", appSettings],
+    [ICON_COUPON + " Admin Coupon Manager", adminCoupons]
+  ] : [];
+  const customerBoxes = (USER.role === "customer") ? [
+    [ICON_CART + " Cart", cartScreen, "", cartCount || ""],
+    [ICON_TRACK + " Track Package", trackScreen],
+    [ICON_COUPON + " Coupon Codes", couponScreen]
+  ] : [];
+  const boxes = [
+    [ICON_MEMBER + " DPP Members", user1],
+    [ICON_SHOP + " Stocks & Purchases", user2],
+    [ICON_SHIELD + " Insurance", insurances],
+    [ICON_BOX + " Packages", packagesList],
+    [ICON_HOSP + " Hospital Services", hospitalServices],
+    [ICON_MUSIC + " Bookings & Music", musicBookings],
+    [ICON_STAR + " Third Party Sponsors", sponsors],
+    [ICON_SPORT + " DPP Sports", dppSports],
+    [ICON_CHART + " Sales Graph", salesScreen],
+    [ICON_CHAT + " WhatsApp & YouTube", communications],
+    ...customerBoxes,
+    ...adminBoxes,
+    [ICON_OUT + " Logout", logout, "danger"]
+  ];
+  showGrid("DPPonline", boxes, "", hello);
+}
+
+function renderGenericList(sectionKey, title, backTo) {
+  const content = DB[sectionKey];
+  if (!content) { show(title, [], `<div class="card">No data.</div>`, backTo); return; }
+  let items = [];
+  if (Array.isArray(content)) {
+    content.forEach(item => {
+      if (item && typeof item === "object") {
+        const name = Object.keys(item)[0];
+        items.push([name, item[name]]);
+      }
+    });
+  } else if (typeof content === "object") {
+    Object.entries(content).forEach(([k, v]) => items.push([k, v]));
+  }
+
+  const boxes = items.map(([name, details]) => [
+    name,
+    () => {
+      let price = "";
+      if (Array.isArray(details)) {
+        const p = details.find(x => x.Price || x["Ticket Price"]);
+        price = p ? (p.Price || p["Ticket Price"]) : "";
+      } else if (details && typeof details === "object") {
+        price = details.Price || details["Ticket Price"] || "";
+      }
+
+      const buyBtn = (USER.role === "customer")
+        ? `<button class="btn-primary" onclick="addToCart('${name.replace(/'/g,"\\'")}', '${String(price).replace(/'/g,"\\'")}')">+ Add to Cart</button>`
+        : "";
+
+      show(name, [], `<div class="card">${detailsHTML(details)}</div>${buyBtn}`, () => renderGenericList(sectionKey, title, backTo));
+    }
+  ]);
+
+  showGrid(title, boxes, "", "", backTo);
+}
+
+function printMember(role, back) { const list = (DB.dpp_members && DB.dpp_members[role]) || []; show(role, [], memberDetailsHTML(list), back); }
+function user1() { showGrid("DPP Member details", [
+  ["◉ Administrative Officers", adminOfficers],
+  ["◉ Assistant Officers", assistantOfficers]
+], "", "", mainMenu); }
+function adminOfficers() { showGrid("Administrative Officers", [
+  ["◉ Owners' Details", () => printMember("Owner(CEO)", adminOfficers)],
+  ["◉ Managers' Details", () => printMember("Manager", adminOfficers)],
+  ["◉ Deputy Head Manager", () => printMember("Deputy Head Manager", adminOfficers)],
+  ["◉ Deputy Manager", () => printMember("Deputy Manager", adminOfficers)]
+], "", "", user1); }
+function assistantOfficers() { showGrid("Assistant Officers", [
+  ["◉ Sales Manager", () => printMember("Sales Manager", assistantOfficers)],
+  ["◉ Financial Officer", () => printMember("Financial Officer", assistantOfficers)],
+  ["◉ Media Assistant", () => printMember("Media Assistant", assistantOfficers)],
+  ["◉ Assistant nb 1", () => printMember("Assistant nb 1", assistantOfficers)]
+], "", "", user1); }
+function user2() { showGrid("DPP Stocks & Purchases", [
+  ["▦ Underwears", underwears],
+  ["▦ Beverages", beverages]
+], "", "", mainMenu); }
+
+function underwears() {
+  const list = DB.underwears || [];
+  const boxes = list.map(item => {
+    const name = getName(item);
+    return [name, () => {
+      const price = Array.isArray(item) ? (item.find(p=>p.Price)?.Price || "") : (item.Price || "");
+      show(name, [], `<div class="card">${detailsHTML(item)}</div>${USER.role === "customer" ? `<button class="btn-primary" onclick="addToCart('${name.replace(/'/g,"\\'")}', '${String(price).replace(/'/g,"\\'")}')">+ Add to Cart</button>` : ""}`, underwears);
+    }];
+  });
+  showGrid("DPP Underwears", boxes, list.length ? "" : `<div class="card">No data.</div>`, "", user2);
+}
+
+function beverages() {
+  const list = DB.beverages || [];
+  const boxes = list.map(item => {
+    const name = Object.keys(item)[0];
+    const details = item[name];
+    const price = Array.isArray(details) ? (details.find(p=>p.Price)?.Price || "") : (details.Price || "");
+    return [name, () => {
+      show(name, [], `<div class="card">${detailsHTML(details)}</div>${USER.role === "customer" ? `<button class="btn-primary" onclick="addToCart('${name.replace(/'/g,"\\'")}', '${String(price).replace(/'/g,"\\'")}')">+ Add to Cart</button>` : ""}`, beverages);
+    }];
+  });
+  showGrid("DPP Beverages", boxes, list.length ? "" : `<div class="card">No data.</div>`, "", user2);
+}
+
+function insurances() { renderGenericList("insurances", "Insurance", mainMenu); }
+function packagesList() { renderGenericList("packages", "Packages", mainMenu); }
+function hospitalServices() { renderGenericList("hospital_services", "Hospital Services", mainMenu); }
+function musicBookings() { renderGenericList("music_event_bookings", "Bookings & Music", mainMenu); }
+function sponsors() { renderGenericList("third_party_sponsers", "Third Party Sponsors", mainMenu); }
+function dppSports() { renderGenericList("dpp_sports", "DPP Sports", mainMenu); }
+
+function communications() { showGrid("WhatsApp & YouTube", [
+  [ICON_YOUTUBE + " YouTube", ytScreen],
+  [ICON_WHATSAPP + " WhatsApp", waScreen]
+], "", "", mainMenu); }
+function ytScreen() { const qr = "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=" + encodeURIComponent("https://www.youtube.com/@DppPrivet.limited"); show("YouTube", [], `<div class="card">Official DPP YouTube Link<br><a href="https://www.youtube.com/@DppPrivet.limited">www.youtube.com/@DppPrivet.limited</a><br><br>Scan QR:<img src="${qr}" style="display:block;margin:10px auto;background:#fff;padding:8px"></div>`, communications); }
+function waScreen() { const WA = "https://chat.whatsapp.com/GQKYwUWTC3fEWSSiPh11FU?s=cl&p=a&iam=2"; const qr = "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=" + encodeURIComponent(WA); show("WhatsApp", [], `<div class="card">WhatsApp Group Link<br><a href="${WA}">${WA}</a><br><br>Scan QR:<img src="${qr}" style="display:block;margin:10px auto;background:#fff;padding:8px"></div>`, communications); }
+
+async function salesScreen() {
+  const data = await api("/api/sales");
+  const max = Math.max(...data.map(d => d.amount), 1);
+  const monthBoxes = data.map(d => `<div class="card"><div class="row"><span class="row-key">${d.month} 2026</span><span class="row-val"><b>${money(d.amount)}</b></span></div><div class="chart-bar"><div class="chart-bar-fill" style="width:${Math.round(d.amount/max*180)}px"></div><span>${d.items} items sold</span></div></div>`).join("");
+  show("Sales Graph 2026", [], `<div class="chart-wrap">${monthBoxes}</div>`, mainMenu);
+}
+
+function couponScreen() { if (USER.role !== "customer") return mainMenu(); show("Coupon Codes", [], `<div class="card"><div class="row"><span class="row-key">Your Free Coupon</span><span class="row-val"><b>${USER.coupon || "None"}</b></span></div><div class="row"><span class="row-key">Discount</span><span class="row-val">15% OFF</span></div></div>`, mainMenu); }
+
+let APPLIED_COUPON = 0;
+
+function cartScreen() {
+  if (USER.role !== "customer") return mainMenu();
+  if (!CART.length) { show("Cart", [], `<div class="card">Your cart is empty.</div>`, mainMenu); return; }
+  const subtotal = CART.reduce((s, c) => s + c.price * c.qty, 0);
+  const transport = +(subtotal * (SETTINGS.transportPct / 100)).toFixed(2);
+  const handling = SETTINGS.handlingFee;
+  const discount = +(subtotal * (APPLIED_COUPON / 100)).toFixed(2);
+  const total = Math.max(0, subtotal + transport + handling - discount);
+  const itemsHTML = CART.map((c, i) => `<div class="row"><span class="row-key">${c.name}</span><span class="row-val">${money(c.price)} x ${c.qty} = <b>${money(c.price * c.qty)}</b><button style="width:auto;padding:4px 10px;margin:0 0 0 8px" class="btn-danger" onclick="removeCart(${i})">✕</button></span></div>`).join("");
+  show("Cart", [
+    [ICON_COUPON + " Apply Coupon", applyCouponScreen],
+    [ICON_CART + " Checkout", checkoutScreen, "btn-ok"],
+    ["✕ Clear Cart", () => { CART = []; saveCart(); cartScreen(); }, "btn-danger"]
+  ], `<div class="card">${itemsHTML}</div><div class="card"><div class="row"><span class="row-key">Subtotal</span><span class="row-val">${money(subtotal)}</span></div><div class="row"><span class="row-key">Transport Fee (${SETTINGS.transportPct}%)</span><span class="row-val">${money(transport)}</span></div><div class="row"><span class="row-key">Handling Fee</span><span class="row-val">${money(handling)}</span></div>${discount ? `<div class="row"><span class="row-key">Coupon Discount (${APPLIED_COUPON}%)</span><span class="row-val">-${money(discount)}</span></div>` : ""}<div class="row"><span class="row-key"><b>Total</b></span><span class="row-val"><b>${money(total)}</b></span></div></div>`, mainMenu);
+}
+
+function removeCart(i) { CART.splice(i, 1); saveCart(); cartScreen(); }
+function applyCouponScreen() { show("Apply Coupon", [["Apply", checkCoupon, "btn-primary"]], `<input id="cc" placeholder="Enter coupon code">`, cartScreen); }
+async function checkCoupon() { const code = document.getElementById("cc").value.trim().toUpperCase(); const r = await api("/api/coupon/check", { method:"POST", body: JSON.stringify({ code }) }); if (r.error) { alert(String(r.error)); return; } APPLIED_COUPON = r.discount; alert(`Coupon applied: ${r.discount}% off`); cartScreen(); }
+
+/* CHECKOUT with red validation */
+function checkoutScreen() {
+  if (!CART.length) return cartScreen();
+  show("Checkout", [["✓ Place Order", placeOrder, "btn-ok"]], `
+    <input id="co_name" placeholder="Full Name *" value="${USER.username || ''}" autocorrect="off">
+    <div id="co_name_err" class="err-msg"></div>
+    <input id="co_phone" placeholder="Phone Number *" value="${USER.phone || ''}" autocorrect="off">
+    <div id="co_phone_err" class="err-msg"></div>
+    <input id="co_email" placeholder="Email *" value="${USER.email || ''}" autocorrect="off">
+    <div id="co_email_err" class="err-msg"></div>
+    <input id="co_addr" placeholder="Delivery Address *" value="${USER.address || ''}" autocorrect="off">
+    <div id="co_addr_err" class="err-msg"></div>
+  `, cartScreen);
+}
+
+function markErr(inputId, msg) {
+  const el = document.getElementById(inputId);
+  const errEl = document.getElementById(inputId + "_err");
+  if (!el) return;
+  if (msg) {
+    el.classList.add("err");
+    if (errEl) errEl.textContent = msg;
+  } else {
+    el.classList.remove("err");
+    if (errEl) errEl.textContent = "";
+  }
+}
+
+function validateCheckout(name, phone, email, addr) {
+  let valid = true;
+  if (!name || name.length < 3) { markErr("co_name", "Name must be at least 3 characters"); valid = false; }
+  else markErr("co_name", "");
+
+  if (!phone || !/^[+\d][\d\s\-]{6,}$/.test(phone)) { markErr("co_phone", "Enter a valid phone number (min 7 digits)"); valid = false; }
+  else markErr("co_phone", "");
+
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { markErr("co_email", "Enter a valid email (e.g. name@domain.com)"); valid = false; }
+  else markErr("co_email", "");
+
+  if (!addr || addr.length < 5 || !/[a-zA-Z0-9]/.test(addr)) { markErr("co_addr", "Enter a valid address (min 5 chars, letters/numbers)"); valid = false; }
+  else markErr("co_addr", "");
+
+  return valid;
+}
+
+async function placeOrder() {
+  const name = document.getElementById("co_name").value.trim();
+  const phone = document.getElementById("co_phone").value.trim();
+  const email = document.getElementById("co_email").value.trim();
+  const addr = document.getElementById("co_addr").value.trim();
+  if (!validateCheckout(name, phone, email, addr)) return;
+
+  const subtotal = CART.reduce((s, c) => s + c.price * c.qty, 0);
+  const transport = +(subtotal * (SETTINGS.transportPct / 100)).toFixed(2);
+  const handling = SETTINGS.handlingFee;
+  const discount = +(subtotal * (APPLIED_COUPON / 100)).toFixed(2);
+  const total = Math.max(0, subtotal + transport + handling - discount);
+  const maxHours = SETTINGS.maxDays * 24;
+  const minHours = SETTINGS.minHours;
+  const hoursToDeliver = Math.floor(minHours + Math.random() * (maxHours - minHours + 1));
+  const id = "DPP-" + Math.floor(100000 + Math.random() * 900000);
+  const placedAt = Date.now();
+  const deliverAt = placedAt + hoursToDeliver * 3600 * 1000;
+  const order = { id, user: USER.username, name, phone, email, addr, items: CART, subtotal, transport, handling, discount, total, placedAt, deliverAt, cancelled: false, refunded: false, returned: false, saleLogged: false };
+  ORDERS.push(order); saveOrders(); CART = []; saveCart(); APPLIED_COUPON = 0;
+  setNotif(`Order ${id} placed.`);
+  bumpVersion();
+
+  // Notify admin email
+  try {
+    await api("/api/notify-order", { method:"POST", body: JSON.stringify({ id, total, user: USER.username }) });
+  } catch(e) {}
+  // Open mailto link (optional fallback)
+  const subject = encodeURIComponent(`New DPP Order ${id}`);
+  const body = encodeURIComponent(`New Order ${id}\nUser: ${USER.username}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nAddress: ${addr}\nTotal: ${money(total)}`);
+  const mailBtn = `<a href="mailto:${ADMIN_EMAIL}?subject=${subject}&body=${body}" style="display:block;text-align:center;margin:10px 0;padding:12px;background:var(--ok);color:#fff;border-radius:10px;text-decoration:none;font-weight:bold">📧 Email Order to Admin</a>`;
+
+  show("Order Placed", [], `
+    <div class="card">
+      <div class="row"><span class="row-key">Delivery ID</span><span class="row-val"><b>${id}</b></span></div>
+      <div class="row"><span class="row-key">Name</span><span class="row-val">${name}</span></div>
+      <div class="row"><span class="row-key">Phone</span><span class="row-val">${phone}</span></div>
+      <div class="row"><span class="row-key">Email</span><span class="row-val">${email}</span></div>
+      <div class="row"><span class="row-key">Address</span><span class="row-val">${addr}</span></div>
+      <div class="row"><span class="row-key">Total Paid</span><span class="row-val"><b>${money(total)}</b></span></div>
+      <div class="row"><span class="row-key">Expected Delivery</span><span class="row-val">${new Date(deliverAt).toLocaleString()}</span></div>
+    </div>
+    ${mailBtn}
+    <div class="card small-muted">Save your Delivery ID: ${id}</div>
+  `, mainMenu);
+}
+
+function trackScreen() {
+  if (USER.role !== "customer") return mainMenu();
+  const myOrders = ORDERS.filter(o => o.user === USER.username);
+  const boxes = myOrders.map(o => [`${o.id} — ${o.cancelled ? "Cancelled" : getStatus(o).label}`, () => trackDetail(o.id)]);
+  boxes.push(["◌ Enter Delivery ID manually", manualTrack]);
+  showGrid("Track Package", boxes, myOrders.length ? "" : `<div class="card">No orders yet.</div>`, "", mainMenu);
+}
+function manualTrack() { show("Track Package", [["Track", () => trackDetail(document.getElementById('tid').value.trim()), "btn-primary"]], `<input id="tid" placeholder="Enter Delivery ID (e.g. DPP-123456)">`, trackScreen); }
+
+function getStatus(o) {
+  if (o.cancelled) return { label: "Cancelled", pct: 100 };
+  if (o.refunded) return { label: "Refunded", pct: 100 };
+  if (o.returned) return { label: "Return Requested", pct: 100 };
+  const now = Date.now(); const totalMs = o.deliverAt - o.placedAt; const elapsed = now - o.placedAt;
+  const pct = Math.max(0, Math.min(100, Math.round(elapsed / totalMs * 100)));
+  if (pct >= 100) return { label: "Delivered Successfully", pct: 100, delivered: true };
+  if (pct >= 75) return { label: "Out for Delivery", pct };
+  if (pct >= 40) return { label: "Dispatched", pct };
+  return { label: "Packing", pct };
+}
+
+async function trackDetail(id) {
+  const o = ORDERS.find(x => x.id === id);
+  if (!o) { alert("Delivery ID not found"); return; }
+  const st = getStatus(o);
+  if (st.delivered && !o.saleLogged) {
+    o.saleLogged = true; saveOrders();
+    const itemCount = o.items.reduce((s, c) => s + c.qty, 0);
+    await api("/api/sales/add", { method:"POST", body: JSON.stringify({ items: itemCount, amount: o.total }) });
+    setNotif(`Order ${o.id} delivered! Sales updated.`);
+  }
+  show("Track " + o.id, [
+    ["✕ Cancel Order", () => updateOrder(o.id, { cancelled: true }), "btn-danger"],
+    ["↩ Request Refund", () => updateOrder(o.id, { refunded: true })],
+    ["↩ Request Return", () => updateOrder(o.id, { returned: true })]
+  ], `<div class="card"><div class="row"><span class="row-key">Status</span><span class="row-val"><b>${st.label}</b></span></div><div class="status-bar"><div class="status-fill" style="width:${st.pct}%"></div></div><div class="small-muted">${st.pct}% complete</div><div class="row"><span class="row-key">Expected Delivery</span><span class="row-val">${new Date(o.deliverAt).toLocaleString()}</span></div><div class="row"><span class="row-key">Address</span><span class="row-val">${o.addr}</span></div><div class="row"><span class="row-key">Phone</span><span class="row-val">${o.phone}</span></div><div class="row"><span class="row-key">Email</span><span class="row-val">${o.email}</span></div><div class="row"><span class="row-key">Total</span><span class="row-val">${money(o.total)}</span></div></div>`, trackScreen);
+}
+
+function updateOrder(id, patch) {
+  const o = ORDERS.find(x => x.id === id);
+  if (!o) return;
+  Object.assign(o, patch);
+  saveOrders();
+  const labels = { cancelled: "Cancelled", refunded: "Refund Requested", returned: "Return Requested" };
+  const key = Object.keys(patch)[0];
+  setNotif(`Order ${id}: ${labels[key] || key}`);
+  bumpVersion();
+  trackDetail(id);
+}
+
+function adminEdit() { if(USER.role !== "admin") return mainMenu(); const sections = Object.keys(DB); const boxes = sections.map(s => [s, () => editSection(s)]); showGrid("Admin: Edit Database", boxes, "", "", mainMenu); }
+function editSection(s) { const cur = JSON.stringify(DB[s], null, 2); show("Edit: " + s, [["Save", () => saveSection(s), "btn-primary"]], `<textarea id="ed">${cur}</textarea>`, adminEdit); }
+async function saveSection(s) { let data; try { data = JSON.parse(document.getElementById("ed").value); } catch(e) { alert("Invalid JSON: " + e.message); return; } const r = await api("/api/db/" + s, { method:"PUT", body: JSON.stringify(data) }); if(r.error) return alert(String(r.error)); DB[s] = data; setNotif(`Database section "${s}" updated.`); bumpVersion(); alert("Saved"); adminEdit(); }
+
+function appSettings() {
+  if(USER.role !== "admin") return mainMenu();
+  show("Admin: App Settings", [["Save Settings", saveSettings, "btn-primary"]], `
+    <div class="card small-muted">Transport Fee (%)</div>
+    <input id="st_transport" type="number" value="${SETTINGS.transportPct}">
+    <div class="card small-muted">Handling Fee ($)</div>
+    <input id="st_handling" type="number" value="${SETTINGS.handlingFee}">
+    <div class="card small-muted">Minimum Delivery Time (Hours)</div>
+    <input id="st_minh" type="number" value="${SETTINGS.minHours}">
+    <div class="card small-muted">Maximum Delivery Time (Days)</div>
+    <input id="st_maxd" type="number" value="${SETTINGS.maxDays}">
+    <div class="card small-muted">Notification Bar Text</div>
+    <input id="st_notif" value="${String(NOTIF || "").replace(/"/g,'&quot;')}">`, mainMenu);
+}
+function saveSettings() {
+  SETTINGS.transportPct = parseFloat(document.getElementById("st_transport").value) || 15;
+  SETTINGS.handlingFee = parseFloat(document.getElementById("st_handling").value) || 250;
+  SETTINGS.minHours = parseInt(document.getElementById("st_minh").value) || 1;
+  SETTINGS.maxDays = parseInt(document.getElementById("st_maxd").value) || 60;
+  const n = document.getElementById("st_notif").value;
+  localStorage.setItem("dpp_settings", JSON.stringify(SETTINGS));
+  setNotif(n); bumpVersion(); alert("Settings saved"); mainMenu();
+}
+
+async function adminCoupons() {
+  if(USER.role !== "admin") return mainMenu();
+  const list = await api("/api/coupon/list");
+  const rows = Array.isArray(list) && list.length
+    ? list.map(c => `<div class="row"><span class="row-key">${c.code}</span><span class="row-val">${c.discount}% OFF ${c.used ? "(used)" : ""}</span></div>`).join("")
+    : `<div class="card">No coupons yet.</div>`;
+  show("Coupon Manager", [["Create New Coupon", createCouponScreen, "btn-primary"]], `<div class="card">${rows}</div>`, mainMenu);
+}
+function createCouponScreen() {
+  show("Create Coupon", [["Create", submitCoupon, "btn-ok"]], `
+    <div class="card small-muted">Coupon Code (e.g. DPP20)</div>
+    <input id="cp_code" placeholder="DPP20" autocorrect="off" autocapitalize="characters">
+    <div class="card small-muted">Discount %</div>
+    <input id="cp_disc" type="number" value="15" min="1" max="90">`, adminCoupons);
+}
+async function submitCoupon() {
+  const code = document.getElementById("cp_code").value.trim().toUpperCase();
+  const disc = parseInt(document.getElementById("cp_disc").value) || 15;
+  const r = await api("/api/coupon/create", { method:"POST", body: JSON.stringify({ code, discount: disc }) });
+  if (r.error) { alert(String(r.error)); return; }
+  setNotif(`Coupon ${code} (${disc}% off) created.`);
+  bumpVersion();
+  alert(`Created: ${code} (${disc}% off)`);
+  adminCoupons();
+}
+
+/* AI ASSISTANT */
+const AI_KB = [
+  { topic:"login", k:["login","sign in","signin","log in","enter","access account","cant login"], a:"To login: type your username and password, then tap Login." },
+  { topic:"register", k:["register","sign up","signup","new account","create account","join"], a:"Tap 'No account? Register', choose a username (min 3 chars) and password (min 6 chars). You get a FREE 15% discount coupon." },
+  { topic:"cart", k:["cart","buy","purchase","add item","add to cart","shopping","order item"], a:"Only customers can buy. Open Stocks & Purchases → Underwears or Beverages → tap an item → + Add to Cart. Then open Cart." },
+  { topic:"checkout", k:["checkout","check out","place order","confirm order","delivery address","payment"], a:"Open Cart → Checkout → fill Name, Phone, Email, Address → Place Order. You get a Delivery ID like DPP-123456." },
+  { topic:"coupon", k:["coupon","promo","discount code","voucher","15%","free coupon","apply coupon"], a:"New customers get a free 15% coupon (DPP15-XXXXX). In Cart → Apply Coupon → enter the code → discount applies. Admins can create more via Admin Coupon Manager." },
+  { topic:"track", k:["track","tracking","package","where is my order","delivery id","delivery status","shipment"], a:"Open Track Package. Select your order or enter the Delivery ID. Progress bar updates automatically — at 100% it shows Delivered Successfully." },
+  { topic:"refund", k:["cancel","refund","return","money back","stop order"], a:"Open Track Package → open the order → use Cancel Order, Request Refund, or Request Return buttons." },
+  { topic:"theme", k:["theme","dark","light","dark mode","light mode","night mode","switch color"], a:"Tap the ☀ / ☾ button in the top status bar to switch Dark/Light mode." },
+  { topic:"profile", k:["profile","my profile","password","change password","email","phone","telephone","address","account info"], a:"Tap your username top-right (e.g. Sanuga : ADMIN) or use the sidebar → My Profile." },
+  { topic:"sidebar", k:["sidebar","menu","libary","library","navigate","navigation","hamburger"], a:"Tap the ≡ button top-left to open the Libary sidebar — Home, My Profile, Notifications, Theme Toggle, Logout." },
+  { topic:"notif", k:["notification","notifications","bell","alerts","unread","badge"], a:"Tap the bell icon in the top bar. It shows full notification history and a red badge with the unread count." },
+  { topic:"sales", k:["sales","graph","report","chart","revenue","monthly sales","2026"], a:"Open Sales Graph. Jan 2026 starts empty; Feb–Dec seeded randomly. When a customer's order is Delivered, it adds to the current month automatically." },
+  { topic:"admin_edit", k:["admin edit","edit database","edit db","edit json","change underwear","change beverage","edit section"], a:"Admins only: Admin Edit DB → pick a section → edit JSON → Save. Updates both database.db and DataBase(DPP).json." },
+  { topic:"admin_settings", k:["app settings","transport fee","handling fee","delivery time","max delivery","min delivery","settings"], a:"Admins only: Admin App Settings. Change Transport Fee %, Handling Fee $, Min Delivery Hours, Max Delivery Days, Notification Bar Text." },
+  { topic:"insurance", k:["insurance","assurance","coverage","policy"], a:"Open Insurance box in main menu — shows all insurance packages from DataBase(DPP).json." },
+  { topic:"sports", k:["sports","olympic","ticket","tokyo","game"], a:"Open DPP Sports box — shows Olympic 2027 ticket packages." },
+  { topic:"music", k:["music","bookings","event","concert","night","show"], a:"Open Bookings & Music box — shows all music events and booking options." },
+  { topic:"hospital", k:["hospital","service","treatment","doctor","checkup","transplant"], a:"Open Hospital Services box — shows all DPP hospital services and treatments." },
+  { topic:"sponsors", k:["sponsors","sponsor","partners","partner","third party"], a:"Open Third Party Sponsors box — lists all DPP sponsors and partners." },
+  { topic:"media", k:["whatsapp","youtube","qr","link","scan","qr code"], a:"Open WhatsApp & YouTube box → tap YouTube or WhatsApp → shows link and QR code." },
+  { topic:"logout", k:["logout","log out","exit","sign out","quit"], a:"Tap Logout in the top right corner of the status bar or in the sidebar." },
+  { topic:"members", k:["member","members","owner","manager","ceo","staff list","team"], a:"Open DPP Members box → Administrative Officers / Assistant Officers → pick a role to view details." },
+  { topic:"stocks", k:["stocks","stock","products","items","underwears","underwear","beverages","drink"], a:"Open Stocks & Purchases box → Underwears or Beverages → tap any item for full details." }
+];
+
+const AI_BLOCK = [
+  "joke","funny","weather","news","president","prime minister","politics","math","calculate","solve","homework",
+  "write code","write a poem","story","song","movie","game","cricket","football","love","girlfriend","boyfriend",
+  "date","time now","what time","who are you","your name","are you human","are you real","sing","dance","translate",
+  "recipe","food","cook","travel","flight","hotel","bitcoin price","stock market","crypto","hack","cheat","virus"
+];
+
+let AI_LAST_TOPIC = null;
+let aiOpened = false;
+function aiIsBlocked(q) { return AI_BLOCK.some(word => q.includes(word)); }
+function aiScoreMatch(q, item) { let score = 0; item.k.forEach(word => { if (q.includes(word)) score += word.length; }); return score; }
+function aiAnswer(q) {
+  const query = q.toLowerCase().trim();
+  if (!query) return "Please type a question about the DPPonline app.";
+  if (aiIsBlocked(query)) return "I can only help with the DPPonline app. Ask me things like: 'how to checkout', 'how to track package', 'how to apply coupon', 'how does admin edit work'.";
+  let best = null, bestScore = 0;
+  for (const item of AI_KB) { const score = aiScoreMatch(query, item); if (score > bestScore) { bestScore = score; best = item; } }
+  if (best && bestScore >= 3) { AI_LAST_TOPIC = best.topic; return best.a; }
+  return "I'm only trained for the DPPonline app. Try asking: 'how to add to cart', 'how to checkout', 'how to track my order', 'how to apply a coupon', 'how to edit database as admin', or 'how to change theme'.";
+}
+function toggleAI() {
+  const p = document.getElementById("ai-panel");
+  p.classList.toggle("open");
+  if (!aiOpened && p.classList.contains("open")) {
+    aiOpened = true;
+    aiAddMsg("bot", "Hi! I'm the DPP AI Assistant. I only answer questions about the DPPonline app. Ask me: 'how to checkout', 'how to track my package', 'how to apply a coupon'.");
+  }
+}
+function aiAddMsg(who, text) {
+  const b = document.getElementById("ai-body");
+  const d = document.createElement("div");
+  d.className = "ai-msg " + who;
+  d.textContent = text;
+  b.appendChild(d);
+  b.scrollTop = b.scrollHeight;
+}
+function aiSend() {
+  const inp = document.getElementById("ai-in");
+  const q = inp.value.trim();
+  if (!q) return;
+  aiAddMsg("user", q);
+  inp.value = "";
+  setTimeout(() => aiAddMsg("bot", aiAnswer(q)), 150);
+}
+(function makeDraggable() {
+  const fab = document.getElementById("ai-fab");
+  let dragging = false, moved = false, startX = 0, startY = 0, origLeft = 0, origTop = 0;
+  function down(e) {
+    const t = e.touches ? e.touches[0] : e;
+    dragging = true; moved = false;
+    startX = t.clientX; startY = t.clientY;
+    const rect = fab.getBoundingClientRect();
+    origLeft = rect.left; origTop = rect.top;
+    fab.style.left = origLeft + "px"; fab.style.top = origTop + "px";
+    fab.style.right = "auto"; fab.style.bottom = "auto";
+  }
+  function move(e) {
+    if (!dragging) return;
+    const t = e.touches ? e.touches[0] : e;
+    const dx = t.clientX - startX, dy = t.clientY - startY;
+    if (Math.abs(dx) > 4 || Math.abs(dy) > 4) moved = true;
+    let nx = origLeft + dx, ny = origTop + dy;
+    nx = Math.max(4, Math.min(window.innerWidth - 62, nx));
+    ny = Math.max(4, Math.min(window.innerHeight - 62, ny));
+    fab.style.left = nx + "px"; fab.style.top = ny + "px";
+  }
+  function up() { dragging = false; }
+  fab.addEventListener("touchstart", down, {passive:true});
+  fab.addEventListener("touchmove", move, {passive:true});
+  fab.addEventListener("touchend", up);
+  fab.addEventListener("mousedown", down);
+  window.addEventListener("mousemove", move);
+  window.addEventListener("mouseup", up);
+  fab.addEventListener("click", () => { if (!moved) toggleAI(); });
+})();
+
+(async function boot() {
+  renderVersion();
+  const me = await api("/api/me");
+  if(me && me.id) {
+    USER = { username: me.username || "user", role: me.role, coupon: me.coupon, phone: me.phone, email: me.email, address: me.address };
+    await loadDB(); mainMenu();
+  } else { loginScreen(); }
+})();
+</script>
+</body>
+</html>
